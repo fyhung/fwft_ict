@@ -52,3 +52,11 @@ Spark plan 的 Firestore 配額由同一 Firebase 專案內所有 app 共用，�
 ## 6. 工作室內建說明
 
 開啟 DBMS Studio 後，選擇標題列的 **說明**，即可閱讀涵蓋所有分頁、按鈕、欄位設定、SQL、ER 圖、儲存及驗證功能的完整繁體中文指南。
+
+## 7. 在本機重跑測試
+
+在 `DBMS` 資料夾執行 `npm install` 及 `npm test`。測試會建立臨時 SQLite 資料庫，不讀取學生的專案。發佈靜態網頁不需要安裝這些測試套件。
+
+如要核對 Firestore 規則，先啟動本機 Firestore Emulator，使用專案 ID `demo-ict-dbms` 並載入本資料夾的 `firestore.rules`。在 PowerShell 設定 `$env:DBMS_TEST_EMULATOR='127.0.0.1:18843'`（按實際埠號修改），再執行 `npm test`。未設定此變數時，雲端整合測試會略過，絕不改用正式專案。
+
+如要測試完整瀏覽器流程，把 `DBMS_CHROME` 環境變數設為本機 Chrome 或 Edge 的執行檔路徑，再執行 `npm run test:browser`。測試會在獨立設定檔拖動 ER 資料表、下載及匯入 JSON，再執行 SQL；不需 Google 登入。

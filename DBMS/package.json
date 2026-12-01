@@ -1,0 +1,6 @@
+{
+  "name": "ict-browser-database-studio",
+  "private": true,
+  "scripts": { "test": "node --test tests/*.test.cjs", "test:browser": "node tests/browser-smoke.cjs" },
+  "devDependencies": { "fake-indexeddb": "^6.0.0", "firebase": "12.16.0", "jsdom": "^26.0.0", "playwright-core": "1.62.1", "sql.js": "1.13.0" }
+}
