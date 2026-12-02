@@ -42,7 +42,7 @@
     .design-table{width:100%;min-width:960px;table-layout:fixed}.design-table th{padding:8px 5px;white-space:normal;line-height:1.15;text-align:center;font-size:9.5px}.design-table th:nth-child(1){width:12%}.design-table th:nth-child(2){width:9%}.design-table th:nth-child(3),.design-table th:nth-child(4),.design-table th:nth-child(5){width:5.5%}.design-table th:nth-child(6){width:10%}.design-table th:nth-child(7){width:18%}.design-table th:nth-child(8){width:20%}.design-table th:nth-child(9){width:9.5%}.design-table td{padding:6px 5px}.design-table input[type=text],.design-table input[type=number],.design-table input[type=date],.design-table input[type=datetime-local],.design-table select,.param-row input,.param-row select{width:100%;min-width:0;padding:6px;background:#fff;border:1px solid var(--line);border-radius:7px;font-size:12px}.design-table input[type=checkbox]{width:15px;height:15px;accent-color:var(--purple-700)}.validation-cell{min-width:0}.range-control{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px}.validation-none{display:block;color:var(--muted);font-size:10px;text-align:center}.foreign-cell{min-width:0}.foreign-control{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:4px}.foreign-control label{display:flex;align-items:center;gap:3px;font-size:10px;white-space:nowrap}.foreign-control select:disabled{color:var(--muted);background:#f4f1f6}.center{text-align:center}.row-actions{display:flex;justify-content:center;gap:2px}.mini{min-width:24px;height:26px;padding:0 4px;background:#fff;border:1px solid var(--line);border-radius:7px}.mini:hover{background:var(--purple-100)}.mini.danger{color:var(--danger)}
     .hint{margin:16px;padding:12px 14px;color:#615768;background:var(--purple-50);border-radius:10px;font-size:12px}
     .data-grid{width:max-content;min-width:100%;table-layout:fixed}.data-grid th{min-width:150px;padding:0}.sort-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:10px 11px;color:inherit;font:inherit;font-weight:inherit;letter-spacing:inherit;text-align:left;text-transform:inherit;background:transparent;border:0}.sort-btn:hover{color:var(--purple-900);background:var(--purple-100)}.sort-arrow{color:var(--purple-700);font-size:12px}.sort-btn:not(.active) .sort-arrow{color:#aaa2af}.data-grid .rownum{position:sticky;left:0;z-index:3;width:58px;min-width:58px;padding:10px 5px;text-align:center;background:#f4eff7}.data-grid td.rownum{padding:8px 5px;color:var(--muted);font-size:11px}.row-select{display:flex;align-items:center;justify-content:center;gap:6px}.row-select input{width:16px;height:16px;margin:0;accent-color:var(--danger)}.data-grid tr.selected td{background:#fff4f7}.data-grid tr.selected td.rownum{background:#fce8ed}.cell{min-width:150px;height:36px;padding:8px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.has-date-picker{position:relative}.has-date-picker .cell{padding-right:43px}.data-date-picker{position:absolute;right:5px;top:5px;width:31px;height:26px;padding:2px;color:transparent;background:var(--purple-50);border:1px solid var(--line);border-radius:6px;cursor:pointer}.data-date-picker:hover{background:var(--purple-100);border-color:var(--purple-200)}.data-date-picker::-webkit-datetime-edit{display:none}.data-date-picker::-webkit-calendar-picker-indicator{width:18px;height:18px;margin:0;padding:2px;cursor:pointer}.cell:focus{background:#fbf8fd;box-shadow:inset 0 0 0 2px var(--purple-700);outline:0}.cell.invalid-flash{animation:invalid-cell-fade 1.8s ease-out}@keyframes invalid-cell-fade{0%,22%{color:#812f43;background:#fce8ed;box-shadow:inset 0 0 0 2px #d98a9d}100%{background:#fff;box-shadow:inset 0 0 0 2px transparent}}.null{color:#aaa2af;font-style:italic}
-    .sql-layout{min-height:0;display:grid;grid-template-rows:auto minmax(180px,42%) auto 1fr}.sql-schema-bar{min-width:0;padding:8px 14px;overflow-x:auto;white-space:nowrap;color:var(--purple-800);background:var(--purple-50);border-bottom:1px solid var(--line);font:12px/1.4 "SFMono-Regular",Consolas,monospace}.sql-schema-bar::before{content:"已選 schema：";color:var(--muted);font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-weight:700}.sql-schema-bar.empty{color:var(--muted);font-family:Inter,ui-sans-serif,system-ui,sans-serif}.sql-schema-bar.empty::before{content:""}.editor-shell{min-height:0;display:grid;grid-template-columns:1fr 250px;border-bottom:1px solid var(--line)}#sqlEditor{width:100%;height:100%;min-height:180px;padding:18px;resize:none;color:#f2eafa;background:var(--purple-950);border:0;outline:0;font:13px/1.65 "SFMono-Regular",Consolas,monospace;tab-size:2}
+    .sql-layout{min-width:0;min-height:0;display:grid;grid-template-rows:clamp(116px,22dvh,184px) minmax(185px,1fr)}.editor-shell{min-height:0;display:grid;grid-template-columns:1fr 250px;border-bottom:1px solid var(--line)}#sqlEditor{width:100%;height:100%;min-height:0;padding:12px;resize:none;color:#f2eafa;background:var(--purple-950);border:0;outline:0;font:13px/1.65 "SFMono-Regular",Consolas,monospace;tab-size:2}
     .params{overflow:auto;padding:13px;background:#faf7fc;border-left:1px solid var(--line)}.params h3{margin:0 0 9px;font-size:12px}.param-row{display:grid;grid-template-columns:23px 1fr;gap:6px;margin-bottom:7px;align-items:center}.param-inputs{display:grid;grid-template-columns:76px 1fr;gap:5px}.param-no{color:var(--muted);font:11px monospace;text-align:center}.result-meta{min-height:42px;display:flex;align-items:center;justify-content:space-between;padding:8px 14px;color:var(--muted);font-size:12px;border-bottom:1px solid var(--line)}.results td{padding:8px 10px;white-space:nowrap}
     #erView .actions .btn{flex-shrink:0}.er-stage{position:relative;min-height:0;flex:1;overflow:hidden;cursor:grab;background-color:#fbf9fc;background-image:radial-gradient(#d9cfe0 1px,transparent 1px);background-size:20px 20px;touch-action:none}.er-stage.dragging{cursor:grabbing}.er-world{position:absolute;left:0;top:0;transform-origin:0 0}.er-lines{position:absolute;inset:0;overflow:visible;pointer-events:none}.er-link{fill:none;stroke:#9c79b7;stroke-width:2}.er-link.selected{stroke:var(--purple-700);stroke-width:3}.er-card{position:absolute;width:270px;overflow:hidden;background:#fff;border:1px solid #d7cadf;border-radius:12px;box-shadow:0 7px 22px rgba(49,20,81,.11);cursor:grab;touch-action:none;user-select:none;transition:border-color .16s,box-shadow .16s}.er-card:hover{border-color:var(--purple-600);box-shadow:0 10px 28px rgba(49,20,81,.16)}.er-card.dragging{z-index:5;cursor:grabbing;transition:none}.er-card.selected{border:2px solid var(--purple-700);box-shadow:0 0 0 4px rgba(121,65,167,.13),0 10px 28px rgba(49,20,81,.16)}.er-table-name{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px;padding:0 15px;color:#fff;background:linear-gradient(115deg,var(--purple-900),var(--purple-700));font-size:16px;font-weight:820}.er-table-count{color:#e7dcef;font-size:10px;font-weight:650}.er-field{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:7px;height:31px;padding:0 10px;border-top:1px solid var(--line);font:11px/1.2 "SFMono-Regular",Consolas,monospace}.er-field-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.er-field-type{color:var(--muted);font-size:10px}.er-badges{display:flex;gap:3px}.er-badge{padding:2px 4px;color:var(--purple-800);background:var(--purple-100);border-radius:4px;font:800 8px/1 Inter,ui-sans-serif,system-ui,sans-serif}.er-badge.fk{color:#853c51;background:#f9e5ea}.er-world.compact .er-card{width:240px}.er-world.compact .er-table-name{height:76px;justify-content:center;text-align:center;font-size:21px}.er-world.compact .er-table-count{display:none}.er-empty{position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);text-align:center;pointer-events:none}.er-legend{position:absolute;right:14px;bottom:12px;padding:7px 10px;color:var(--muted);background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:8px;font-size:10px;pointer-events:none}
     dialog{width:min(430px,calc(100vw - 30px));padding:0;border:0;border-radius:16px;box-shadow:0 25px 80px rgba(36,16,63,.28)}dialog::backdrop{background:rgba(29,13,47,.48);backdrop-filter:blur(2px)}.dialog-head{padding:18px 20px 12px}.dialog-head h2{margin:0}.dialog-head p{margin:4px 0 0;color:var(--muted);font-size:12px}.dialog-body{padding:8px 20px 20px}.dialog-body label{display:block;margin:10px 0 5px;font-size:12px;font-weight:700}.dialog-body input{width:100%;padding:10px 11px;border:1px solid #d5cadc;border-radius:9px}.dialog-foot{display:flex;justify-content:flex-end;gap:8px;padding:13px 20px;background:var(--purple-50);border-top:1px solid var(--line)}#projectsDialog{width:min(590px,calc(100vw - 30px))}#fkWarningDialog,#maskWarningDialog{width:min(760px,calc(100vw - 30px))}#helpDialog{width:min(980px,calc(100vw - 30px));max-height:calc(100vh - 30px)}.help-body{max-height:72vh;overflow:auto;padding:5px 22px 24px}.help-nav{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 18px}.help-nav a{padding:6px 9px;color:var(--purple-800);background:var(--purple-50);border:1px solid var(--line);border-radius:7px;text-decoration:none;font-size:11px;font-weight:700}.help-section{scroll-margin-top:10px;padding:12px 0;border-top:1px solid var(--line)}.help-section h3{margin:0 0 8px;color:var(--purple-900);font-size:15px}.help-section p{margin:6px 0;color:#554b5c;font-size:12px}.help-section table{font-size:12px}.help-section th{position:static;width:155px;padding:7px 9px}.help-section td{padding:7px 9px;vertical-align:top}.help-section code{color:var(--purple-900);background:var(--purple-50);border-radius:4px}.warning-list{max-height:55vh;overflow:auto;margin:8px 20px 20px;border:1px solid var(--line);border-radius:10px}.warning-list td{padding:8px 10px}.project-list{max-height:55vh;overflow:auto;padding:8px 20px 20px}.project-card{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;width:100%;margin:8px 0;padding:13px 14px;text-align:left;background:#fff;border:1px solid var(--line);border-radius:10px}.project-card:hover{background:var(--purple-50);border-color:var(--purple-200)}.project-card strong,.project-card span{display:block}.project-card span{margin-top:3px;color:var(--muted);font-size:11px}.project-revision{color:var(--purple-800);font-size:11px;font-weight:750}
@@ -51,7 +51,52 @@
     @media(max-width:820px){main{grid-template-columns:190px 1fr}#projectName,#saveState{display:none}.view-host{padding:10px}.toolbar{padding:10px 10px 0}.editor-shell{grid-template-columns:1fr}.params{display:none}}
     @media(max-width:600px){body{overflow:auto}.app{height:auto;min-height:100%;grid-template-rows:auto 1fr}header{flex-wrap:wrap;padding:10px 12px}.brand p{display:none}main{grid-template-columns:1fr}.sidebar{border-right:0!important;border-bottom:1px solid var(--line)}#tableList{flex-direction:row;overflow:auto}.table-item{min-width:140px}.credits{display:none}.workspace{min-height:650px}.tabs{width:100%}.tab{flex:1}.view-host{padding:10px}}
     .sql-input{display:flex;min-width:0;background:var(--purple-950)}#lineNumbers{margin:0;padding:18px 4px;overflow:hidden;text-align:right;font:13px/1.65 monospace;color:#b99fcf;min-width:32px}#sqlEditor{white-space:pre;overflow:auto}.sql-input textarea{min-width:0}#sqlView{min-height:0}
-    .studio-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:6px 12px;color:var(--muted);font-size:12px}.studio-tools input[type=search],.studio-tools select{max-width:220px;padding:5px}.view details{padding:6px 12px}.view details pre{white-space:pre-wrap;max-height:120px;overflow:auto}.view details textarea{vertical-align:middle;width:min(60%,600px)}#fieldRows>div,#orderFields>div{display:flex;align-items:center;gap:5px;margin:4px}#fieldRows input[type=checkbox]{width:auto}.project-actions{display:flex;flex-wrap:wrap;gap:4px}#projectList .project-card{margin-bottom:4px}#sqlView .sql-layout{flex:1;overflow:auto}#sizeState{font-size:11px;color:#eee}.head-actions{flex-wrap:wrap}#sqlLine{font-family:monospace}
+    .studio-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:6px 12px;color:var(--muted);font-size:12px}.studio-tools input[type=search],.studio-tools select{max-width:220px;padding:5px}.view details{padding:6px 12px}.view details pre{white-space:pre-wrap;max-height:120px;overflow:auto}.view details textarea{vertical-align:middle;width:min(60%,600px)}#fieldRows>div,#orderFields>div{display:flex;align-items:center;gap:5px;margin:4px}#fieldRows input[type=checkbox]{width:auto}.project-actions{display:flex;flex-wrap:wrap;gap:4px}#projectList .project-card{margin-bottom:4px}#sqlView .sql-layout{flex:1;overflow:auto}#sizeState{font-size:11px;color:#eee}.head-actions{flex-wrap:wrap}
+    .tabs{gap:2px;padding:3px}.tab{padding:5px 12px}
+    .side-actions,.sql-group,.result-actions{display:flex;align-items:center;gap:6px}
+    .table-fields{grid-column:1/-1;margin:0 0 4px 12px;padding:3px 8px 3px 12px;list-style:none;border-left:1px solid var(--line);color:var(--muted);font:12px/1.55 Consolas,monospace;overflow-wrap:anywhere}
+    #tableList.with-fields{flex-direction:column}
+    #sqlView .panel-head{flex-wrap:wrap;gap:6px;padding:9px 12px}
+    .sql-toolbar,.sql-options{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+    .sql-options{font-size:12px;color:var(--muted)}
+    .sql-toolbar .btn,.sql-result-panel .btn,.side-actions .btn{padding:5px 8px;white-space:nowrap}
+    .sql-toolbar select{width:auto;max-width:min(180px,48vw);min-width:0;padding:5px}
+    .sql-toolbar button:disabled{opacity:.5;cursor:default}
+    #lineNumbers{padding-top:12px}
+    .sql-result-panel{display:flex;flex-direction:column;min-width:0;min-height:0}
+    .sql-result-panel .result-meta{flex-wrap:wrap;gap:5px 10px;padding:5px 12px;min-height:36px}
+    .sql-result-panel .scroll{flex:1;min-height:0}
+    #resultsDialog{width:100%;height:100dvh;max-width:none;max-height:none;margin:0;border-radius:0}
+    #resultsDialog[open]{display:flex;flex-direction:column}
+    #resultsDialog .sql-result-panel{flex:1}
+    #resultsDialog #expandResults{display:none}
+    #resultsDialog .dialog-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 12px;border-bottom:1px solid var(--line)}
+    @media(max-width:820px){#sqlView .editor-shell{grid-template-columns:minmax(0,1fr) minmax(100px,30%)}#sqlView .params{display:block;padding:7px}.param-inputs{grid-template-columns:minmax(0,1fr)}}
+    @media(max-width:600px){#tableList.with-fields{max-height:45dvh}}
+    .view-host{padding-top:0}
+    .er-card,.er-card.selected{border:1.5px solid #30263b;border-radius:0;box-shadow:none}
+    .er-card.selected{outline:2px solid var(--purple-500);outline-offset:2px}
+    .er-table-name{color:#251931;background:#f5eff9;border-bottom:1px solid #30263b}
+    .er-world.compact .er-table-name{background:#fff;border-bottom:0}
+    .er-table-count{color:var(--muted)}
+    .er-relationship{color:#30263b}
+    .er-relationship.selected{color:var(--purple-700)}
+    .er-link,.er-diamond,.er-participation{stroke:currentColor;stroke-width:1.8}
+    .er-diamond,.er-participation{fill:#fff;pointer-events:auto}
+    .er-cardinality,.er-relation-name{fill:currentColor;font:700 12px system-ui,sans-serif;text-anchor:middle}
+    .er-relation-name{dominant-baseline:central}
+    @media(max-width:820px){.view-host{padding-top:0}}
+    #addRowDialog{width:min(660px,calc(100vw - 30px));max-height:calc(100dvh - 26px)}
+    #addRowDialog .dialog-body{max-height:65dvh;overflow:auto}
+    #newRowFields{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:9px 12px}
+    #newRowFields label{margin:0}#newRowFields input{display:block;margin-top:3px}
+    #addRowTabs{margin:0 20px;width:max-content;max-width:calc(100% - 40px)}
+    .add-row-tab{padding:5px 12px;color:var(--muted);font-weight:750;background:transparent;border:0;border-radius:8px}
+    .add-row-tab[aria-selected="true"]{color:var(--purple-900);background:var(--purple-100)}
+    .add-row-hint{margin:0 0 12px;color:var(--muted);font-size:12px}
+    #newRowsPaste{display:block;width:100%;min-height:130px;margin:6px 0;resize:vertical;padding:9px;border:1px solid var(--line);border-radius:8px;font:13px/1.5 monospace;tab-size:12}
+    #newRowsColumns{display:block;margin-top:4px;color:var(--muted)}
+    #newRowError{color:#812f43;margin:8px 0 0}
   </style>
 </head>
 <body>
@@ -60,16 +105,16 @@
     <header>
       <div class="brand"><div class="mark">DB</div><div><h1>ICT Browser Database Studio</h1><p>東華三院馮黃鳳亭中學</p></div></div>
       <input id="projectName" value="未命名資料庫" aria-label="專案名稱">
-      <div class="head-actions"><span id="sizeState" title="目前 SQLite 資料庫大小及雲端上限"></span><span id="saveState">正在啟動…</span><span id="userChip" class="user-chip hidden"></span><button id="cloudSaveBtn" class="cloud-btn hidden">儲存至雲端</button><button id="cloudProjectsBtn" class="hidden">我的專案</button><button id="authBtn">Google 登入</button><button id="newBtn">新增</button><button id="importBtn">匯入</button><button id="downloadBtn">下載</button><button id="helpBtn">說明</button><input id="fileInput" type="file" accept=".json,application/json" hidden></div>
+      <div class="head-actions"><span id="sizeState" title="目前 SQLite 資料庫大小及雲端上限"></span><span id="saveState">正在啟動…</span><span id="userChip" class="user-chip hidden"></span><button id="cloudSaveBtn" class="cloud-btn hidden">儲存至雲端</button><button id="cloudProjectsBtn" class="hidden">我的專案</button><button id="authBtn">Google 登入</button><button id="newBtn">新增</button><button id="importBtn">匯入</button><button id="downloadBtn" aria-haspopup="dialog" aria-controls="downloadDialog">下載</button><button id="helpBtn">說明</button><input id="fileInput" type="file" accept=".json,application/json" hidden></div>
     </header>
     <main>
       <aside class="sidebar">
-        <div class="side-head"><span class="eyebrow">資料表</span><button id="addTableBtn" class="icon-btn" aria-label="建立資料表">＋</button></div>
+        <div class="side-head"><span class="eyebrow">資料表</span><div class="side-actions"><button id="toggleTableFields" class="btn" aria-expanded="false" aria-controls="tableList">顯示欄位</button><button id="addTableBtn" class="icon-btn" aria-label="建立資料表">＋</button></div></div>
         <div id="tableList"></div>
         <div class="credits">
           <strong>關於本專案</strong>
-          由 fyhung 在 ChatGPT 5.6 sol 協助下製作。
-          <span>東華三院馮黃鳳亭中學<br>資訊及通訊科技<br>2026 年夏季</span>
+          由 fyhung 在 ChatGPT 6.2 sol 協助下製作。
+          <span>東華三院馮黃鳳亭中學<br>資訊及通訊科技<br>2026 Christmas</span>
         </div>
       </aside>
       <section class="workspace">
@@ -86,19 +131,28 @@
             <details><summary>資料表限制與 SQL 預覽</summary><label>每行一項 CHECK 或 UNIQUE 限制<textarea id="extraRules" rows="2"></textarea></label> <button class="btn" id="previewDesign">預覽 SQL</button><pre id="ddlPreview"></pre></details><div class="scroll"><table class="design-table"><thead><tr><th>欄位名稱</th><th>資料類型</th><th class="center">主鍵</th><th class="center">必填</th><th class="center">唯一</th><th>預設值</th><th>輸入驗證</th><th>外鍵</th><th class="center">次序</th></tr></thead><tbody id="designBody"></tbody></table><div class="hint">TEXT 輸入格式：<strong>9</strong> 代表數字，<strong>A</strong> 代表英文字母，<strong>*</strong> 代表英文字母或數字。INTEGER、REAL、DATE 及 DATETIME 欄位可設定選填的最小值及最大值。如未勾選「必填」，仍可輸入 NULL。</div></div>
           </section>
           <section id="sqlView" class="view">
-            <div class="panel-head"><div class="panel-title"><h2>SQL 工作區</h2><p>SQLite JOIN · subquery · 安全綁定參數</p></div><div class="actions"><select id="savedQuerySelect" class="saved-query-select" aria-label="已儲存的查詢"><option value="">已儲存的查詢 (0/10)</option></select><button id="saveQueryBtn" class="btn">儲存查詢</button><button id="deleteSavedQueryBtn" class="btn danger hidden">刪除已儲存查詢</button><button id="clearSqlBtn" class="btn">清除</button><button id="runSqlBtn" class="btn primary">執行選取 SQL</button><button id="runScript" class="btn">執行腳本</button></div></div>
-            <div class="studio-tools"><label><input type="checkbox" id="atomicSql" checked>腳本失敗時全部復原</label><label><input type="checkbox" id="readOnlySql">唯讀練習</label><select id="sqlNames" aria-label="資料表及欄位建議"></select><button id="insertSqlName" class="btn">插入名稱</button><span id="sqlLine"></span></div>
+            <div class="panel-head">
+              <div class="panel-title"><h2>SQL 工作區</h2></div>
+              <div class="sql-toolbar">
+                <div class="sql-group"><select id="savedQuerySelect" class="saved-query-select" aria-label="已儲存的查詢"><option value="">已儲存的查詢 (0/10)</option></select><button id="saveQueryBtn" class="btn">儲存查詢</button><button id="deleteSavedQueryBtn" class="btn danger hidden">刪除查詢</button></div>
+                <div class="sql-group"><select id="sqlNames" aria-label="資料表及欄位建議"></select><button id="insertSqlName" class="btn">插入名稱</button></div>
+                <div class="sql-options"><label><input type="checkbox" id="atomicSql" checked>失敗時全部復原</label><label><input type="checkbox" id="readOnlySql">唯讀練習</label></div>
+                <div class="sql-group"><button id="clearSqlBtn" class="btn">清除</button><button id="runSqlBtn" class="btn primary" title="有反白就執行選取內容，否則執行全部（Ctrl／Command + Enter）">執行 SQL</button></div>
+              </div>
+            </div>
             <div class="sql-layout">
-              <div id="sqlSchema" class="sql-schema-bar empty">請在左方選擇資料表以查看欄位。</div>
               <div class="editor-shell"><div class="sql-input"><pre aria-hidden="true" id="lineNumbers"></pre><textarea id="sqlEditor" spellcheck="false" aria-label="SQL 編輯器">SELECT * FROM sqlite_master
 WHERE type = ?
 ORDER BY name;</textarea></div><div class="params"><h3>查詢參數</h3><div id="paramList"></div><div id="paramEmpty" style="color:var(--muted);font-size:12px">使用 <code>?</code> 加入綁定輸入值。</div></div></div>
-              <div class="result-meta"><select id="sqlResultList" aria-label="陳述式結果" hidden></select><span id="resultMessage">準備執行查詢</span><button id="copyResultsBtn" class="btn hidden">複製結果</button></div><div id="resultsWrap" class="scroll"><div class="welcome"><div>查詢結果會顯示於此。</div></div></div>
+              <div id="sqlResultPanel" class="sql-result-panel">
+                <div class="result-meta"><select id="sqlResultList" aria-label="陳述式結果" hidden></select><span id="resultMessage" role="status">準備執行查詢</span><div class="result-actions"><button id="copyResultsBtn" class="btn hidden">複製結果</button><button id="expandResults" class="btn" aria-haspopup="dialog" aria-controls="resultsDialog" disabled>全螢幕</button></div></div>
+                <div id="resultsWrap" class="scroll"><div class="welcome"><div>查詢結果會顯示於此。</div></div></div>
+              </div>
             </div>
           </section>
           <section id="erView" class="view">
-            <div class="panel-head"><div class="panel-title"><h2>ER 圖</h2><p id="erSubtitle">根據目前的資料庫結構自動產生。</p></div><div class="actions"><button id="erToggleFieldsBtn" class="btn">隱藏欄位</button><button id="erZoomOutBtn" class="btn" title="縮小">−</button><button id="erZoomInBtn" class="btn" title="放大">＋</button><button id="erFitBtn" class="btn">配合視窗</button><button id="erRefreshBtn" class="btn">自動排列</button></div></div>
-            <div id="erStage" class="er-stage"><div id="erWorld" class="er-world"><svg id="erLines" class="er-lines" aria-hidden="true"></svg><div id="erCards"></div></div><div class="er-legend">PK 主鍵 · FK 外鍵 · UQ 唯一 · NN 必填</div></div>
+            <div class="panel-head"><div class="panel-title"><h2>ER 圖</h2><p id="erSubtitle">根據目前的資料庫結構自動產生。</p></div><div class="actions"><button id="erToggleFieldsBtn" class="btn" aria-pressed="false">隱藏欄位</button><button id="erToggleJunctionsBtn" class="btn" aria-pressed="false">隱藏關聯表</button><button id="erZoomOutBtn" class="btn" title="縮小">−</button><button id="erZoomInBtn" class="btn" title="放大">＋</button><button id="erFitBtn" class="btn">配合視窗</button><button id="erRefreshBtn" class="btn">自動排列</button></div></div>
+            <div id="erStage" class="er-stage"><div id="erWorld" class="er-world"><svg id="erLines" class="er-lines" aria-hidden="true"></svg><div id="erCards"></div></div><div class="er-legend">◇ 關係 · 1／M／N 基數 · ○ 選擇性 · │ 強制</div></div>
           </section>
         </div>
       </section>
@@ -116,34 +170,69 @@ ORDER BY name;</textarea></div><div class="params"><h3>查詢參數</h3><div id=
       <nav class="help-nav" aria-label="說明目錄"><a href="#help-start">快速開始</a><a href="#help-title">標題列</a><a href="#help-tables">資料表面板</a><a href="#help-data">資料</a><a href="#help-design">設計</a><a href="#help-sql">SQL</a><a href="#help-er">ER 圖</a><a href="#help-dialogs">彈出視窗</a><a href="#help-save">儲存與備份</a><a href="#help-errors">驗證與錯誤</a><a href="#help-tools">進階操作</a></nav>
       <section id="help-start" class="help-section"><h3>快速開始</h3><p>按左方「＋」建立資料表，在「設計」頁設定欄位，再到「資料」頁輸入記錄。可於「SQL」頁查詢資料，並在「ER 圖」查看資料表關係。所有變更會自動儲存至目前瀏覽器。</p></section>
       <section id="help-title" class="help-section"><h3>標題列</h3><table><tbody>
-        <tr><th>專案名稱</th><td>按名稱方格即可重新命名目前資料庫專案。</td></tr><tr><th>Google 登入 / 登出</th><td>使用 Google 帳戶連接 Firebase。登入後可使用雲端儲存及「我的專案」。</td></tr><tr><th>儲存至雲端</th><td>將 SQLite 資料庫及介面狀態綁定至目前帳戶。若偵測到版本衝突，可另存為新專案。</td></tr><tr><th>我的專案</th><td>查看快照大小，開啟、改名、下載或刪除這個帳戶的個別專案。</td></tr><tr><th>新增</th><td>建立全新的空白專案。執行前會要求確認；如需保留目前內容，請先下載 JSON 備份。</td></tr><tr><th>匯入</th><td>選擇由本工作室下載的 JSON 專案檔，取代目前專案。</td></tr><tr><th>下載</th><td>下載完整 JSON 備份，包括 SQLite 資料、SQL 查詢、目前頁面及資料表次序。</td></tr><tr><th>說明</th><td>開啟本使用指南。</td></tr>
+        <tr><th>專案名稱</th><td>按名稱方格即可重新命名目前資料庫專案。</td></tr><tr><th>Google 登入 / 登出</th><td>使用 Google 帳戶連接 Firebase。登入後可使用雲端儲存及「我的專案」。</td></tr><tr><th>儲存至雲端</th><td>將 SQLite 資料庫及介面狀態綁定至目前帳戶。若偵測到版本衝突，可另存為新專案。</td></tr><tr><th>我的專案</th><td>查看快照大小，開啟、改名、下載或刪除這個帳戶的個別專案。</td></tr><tr><th>新增</th><td>建立全新的空白專案。執行前會要求確認；如需保留目前內容，請先下載 JSON 備份。</td></tr><tr><th>匯入</th><td>選擇由本工作室下載的 JSON 專案檔，取代目前專案。</td></tr><tr><th>下載</th><td>下載可重新匯入的 JSON 備份，或下載含完整報告和頁尾 SQL 查詢的「可查詢 HTML」。選「唯讀 HTML」可直接在新分頁預覽完整報告，不下載檔案。</td></tr><tr><th>說明</th><td>開啟本使用指南。</td></tr>
       </tbody></table></section>
       <section id="help-tables" class="help-section"><h3>左方資料表面板</h3><table><tbody>
-        <tr><th>＋</th><td>建立新資料表。可自訂欄位及主鍵，或用快速模式建立自動遞增的 INTEGER 主鍵 <code>id</code> 及 TEXT 欄位 <code>name</code>。</td></tr><tr><th>資料表名稱</th><td>選擇目前資料表。選擇會更新「資料」、「設計」、SQL schema 提示及 ER 圖焦點。</td></tr><tr><th>數字</th><td>顯示資料表目前的記錄數目。</td></tr><tr><th>↑ / ↓</th><td>改變資料表在面板中的次序。次序會儲存在本機、JSON 備份及 Firebase 雲端專案。</td></tr>
+        <tr><th>＋</th><td>建立新資料表。可自訂欄位及主鍵，或用快速模式建立自動遞增的 INTEGER 主鍵 <code>id</code> 及 TEXT 欄位 <code>name</code>。</td></tr><tr><th>資料表名稱</th><td>選擇目前資料表。選擇會更新「資料」、「設計」及 ER 圖焦點。</td></tr><tr><th>數字</th><td>顯示資料表目前的記錄數目。</td></tr><tr><th>↑ / ↓</th><td>改變資料表在面板中的次序。次序會儲存在本機、JSON 備份及 Firebase 雲端專案。</td></tr>
       </tbody></table></section>
       <section id="help-data" class="help-section"><h3>「資料」頁</h3><table><tbody>
-        <tr><th>重新整理</th><td>重新讀取目前資料表的記錄。</td></tr><tr><th>複製資料表</th><td>將欄位名稱及全部記錄以 tab-separated 格式複製到剪貼簿，可貼入 Excel 或 Google Sheets。</td></tr><tr><th>刪除列</th><td>進入選取模式。勾選一列或多列後按「刪除已選」；「取消」可離開模式而不刪除。</td></tr><tr><th>新增列</th><td>插入一列使用預設值或 NULL 的新記錄。若必填欄位沒有預設值，SQLite 會拒絕操作。</td></tr><tr><th>欄位標題</th><td>按一下按升冪排序，再按一下改為降冪排序。箭嘴顯示目前方向。</td></tr><tr><th>儲存格</th><td>按一下直接編輯；按 Enter 或移開焦點以儲存。可從試算表貼上多列、多欄資料。</td></tr><tr><th>DATE / DATETIME</th><td>按儲存格右方日曆按鈕選擇日期或日期時間；也可直接輸入。Design 設定的最小值及最大值亦會套用於選擇器。</td></tr>
+        <tr><th>重新整理</th><td>重新讀取目前資料表的記錄。</td></tr><tr><th>複製資料表</th><td>將欄位名稱及全部記錄以 tab-separated 格式複製到剪貼簿，可貼入 Excel 或 Google Sheets。</td></tr><tr><th>刪除列</th><td>進入選取模式。勾選一列或多列後按「刪除已選」；「取消」可離開模式而不刪除。</td></tr><tr><th>新增列</th><td>先填寫必填欄位，再新增記錄。也可切換至「貼上多列」，從 Excel／Google Sheets 依欄位次序批量附加資料，不要包含欄位標題。</td></tr><tr><th>欄位標題</th><td>按一下按升冪排序，再按一下改為降冪排序。箭嘴顯示目前方向。</td></tr><tr><th>儲存格</th><td>按一下直接編輯；按 Enter 或移開焦點以儲存。可從試算表貼上多列、多欄資料。</td></tr><tr><th>DATE / DATETIME</th><td>按儲存格右方日曆按鈕選擇日期或日期時間；也可直接輸入。Design 設定的最小值及最大值亦會套用於選擇器。</td></tr>
       </tbody></table></section>
       <section id="help-design" class="help-section"><h3>「設計」頁</h3><table><tbody>
         <tr><th>刪除資料表</th><td>永久刪除目前資料表及其所有資料；執行前會要求確認。</td></tr><tr><th>新增欄位</th><td>在設計草稿加入一個 TEXT 欄位。按「套用變更」後才會寫入 SQLite schema。</td></tr><tr><th>套用變更</th><td>驗證所有設定及現有資料，然後在 transaction 中安全重建資料表。</td></tr><tr><th>欄位名稱</th><td>設定或重新命名欄位；名稱不可留空或重複。</td></tr><tr><th>資料類型</th><td>可選 TEXT、INTEGER、BOOLEAN、DATE、DATETIME、REAL。舊有 BLOB 只會標示為 legacy，不可新增。</td></tr><tr><th>主鍵</th><td>識別每筆記錄。單一主鍵會自動勾選「必填」及「唯一」；複合主鍵的各欄位不會個別設為唯一。</td></tr><tr><th>必填</th><td>建立 <code>NOT NULL</code> 限制，不接受 NULL。</td></tr><tr><th>唯一</th><td>建立 <code>UNIQUE</code> 限制，不接受重複的非 NULL 值。</td></tr><tr><th>預設值</th><td>輸入 SQLite 的 <code>DEFAULT</code> 表達式，例如 <code>0</code>、<code>'待處理'</code> 或 <code>CURRENT_TIMESTAMP</code>。</td></tr><tr><th>TEXT 輸入格式</th><td><code>9</code> 代表數字、<code>A</code> 代表英文字母、<code>*</code> 代表英文字母或數字；其他可用符號包括空格及 <code>- / + ( ) . _ :</code>。</td></tr><tr><th>數值及日期範圍</th><td>INTEGER、REAL、DATE、DATETIME 可設定選填的最小值及最大值；兩者均可留空。</td></tr><tr><th>外鍵</th><td>勾選「連結」後選擇父資料表的主鍵或唯一欄位。若現有值找不到相符父值，系統會列出問題並阻止套用。</td></tr><tr><th>↑ / ↓ / ×</th><td>向上或向下排列欄位；× 刪除欄位。刪除現有欄位會一併移除該欄資料並要求確認。</td></tr>
       </tbody></table></section>
       <section id="help-sql" class="help-section"><h3>「SQL」頁</h3><table><tbody>
-        <tr><th>已儲存的查詢</th><td>選擇最多 10 個已儲存 SQL 查詢之一。</td></tr><tr><th>儲存查詢</th><td>為目前 SQL 命名並儲存；選擇已儲存查詢後，此按鈕會更新該查詢。</td></tr><tr><th>刪除已儲存查詢</th><td>刪除目前選取的已儲存 SQL 查詢。</td></tr><tr><th>清除</th><td>清空 SQL 編輯器並取消已儲存查詢的選取。</td></tr><tr><th>執行選取 SQL</th><td>執行反白的一句 SQL；未反白時，編輯器內須只有一句。亦可按 Ctrl+Enter 或 Command+Enter。支援 SQLite subquery、JOIN、IN、EXISTS、IS NULL、BETWEEN、LIKE、UNION 等；SQLite 不直接支援 ANY、SOME、ALL。</td></tr><tr><th>Schema 提示</th><td>顯示左方所選資料表及欄位，例如 <code>students(id, name)</code>，方便撰寫 SQL。</td></tr><tr><th>查詢參數</th><td>SQL 中每個 <code>?</code> 會產生一個參數輸入。可選文字、數值、BOOLEAN 或 NULL，避免直接拼接輸入值。</td></tr><tr><th>複製結果</th><td>查詢傳回資料時，將結果連同欄位名稱複製到剪貼簿。</td></tr>
+        <tr><th>已儲存的查詢</th><td>選擇最多 10 個已儲存 SQL 查詢之一。</td></tr><tr><th>儲存查詢</th><td>為目前 SQL 命名並儲存；選擇已儲存查詢後，此按鈕會更新該查詢。</td></tr><tr><th>刪除已儲存查詢</th><td>刪除目前選取的已儲存 SQL 查詢。</td></tr><tr><th>清除</th><td>清空 SQL 編輯器並取消已儲存查詢的選取。</td></tr><tr><th>執行 SQL</th><td>有反白時只執行選取內容；沒有反白時執行整個編輯器。亦可按 Ctrl+Enter 或 Command+Enter。支援 SQLite subquery、JOIN、IN、EXISTS、IS NULL、BETWEEN、LIKE、UNION 等；SQLite 不直接支援 ANY、SOME、ALL。</td></tr><tr><th>顯示／隱藏欄位</th><td>在左側切換所有資料表的欄位清單。「插入名稱」會將下拉選單所選的資料表或欄位加入 SQL。</td></tr><tr><th>查詢參數</th><td>SQL 中每個 <code>?</code> 會產生一個參數輸入。可選文字、數值、BOOLEAN 或 NULL，避免直接拼接輸入值。</td></tr><tr><th>複製結果</th><td>查詢傳回資料時，將結果連同欄位名稱複製到剪貼簿。</td></tr><tr><th>全螢幕</th><td>放大目前的結果表，仍可切換及複製結果。按「退出全螢幕」或 Esc 返回。</td></tr>
       </tbody></table></section>
       <section id="help-er" class="help-section"><h3>「ER 圖」頁</h3><table><tbody>
-        <tr><th>隱藏 / 顯示欄位</th><td>切換完整欄位卡與只顯示大型資料表名稱的簡潔模式；關係線仍會保留。</td></tr><tr><th>− / ＋</th><td>縮小或放大 ER 圖；也可使用滑鼠滾輪。</td></tr><tr><th>配合視窗</th><td>調整縮放及位置，使整個 ER 圖放入目前視窗。</td></tr><tr><th>自動排列</th><td>清除手動位置並根據外鍵關係重新排列資料表。</td></tr><tr><th>拖曳背景</th><td>平移整個 ER 畫布。</td></tr><tr><th>拖曳資料表</th><td>手動重新定位個別資料表，關係線會即時跟隨。</td></tr><tr><th>選擇資料表</th><td>按資料表卡會同步選取左方面板的資料表。</td></tr><tr><th>標記</th><td>PK＝主鍵、FK＝外鍵、UQ＝唯一、NN＝必填；關係端點顯示 1、N 或 0..N cardinality。</td></tr>
+        <tr><th>隱藏 / 顯示欄位</th><td>切換實體方框內的欄位清單，不影響關聯表的顯示。</td></tr><tr><th>隱藏 / 顯示關聯表</th><td>將符合條件的關聯表顯示為多對多菱形。該表須有兩組指向不同資料表的外鍵、兩組外鍵合起來是唯一鍵，且沒有其他表引用它。此開關不影響欄位的顯示。</td></tr><tr><th>− / ＋</th><td>縮小或放大 ER 圖；也可使用滑鼠滾輪。</td></tr><tr><th>配合視窗</th><td>調整縮放及位置，使整個 ER 圖放入目前視窗。</td></tr><tr><th>自動排列</th><td>清除手動位置並根據外鍵關係重新排列資料表。</td></tr><tr><th>拖曳背景</th><td>平移整個 ER 畫布。</td></tr><tr><th>拖曳資料表</th><td>手動重新定位個別資料表，關係線會即時跟隨。</td></tr><tr><th>選擇資料表</th><td>按資料表卡會同步選取左方面板的資料表。</td></tr><tr><th>標記</th><td>PK＝主鍵、FK＝外鍵、UQ＝唯一、NN＝必填；DSE 圖中，方框是實體、菱形是關係，1／M／N 表示基數。圓圈 ○ 表示選擇性參與，短線 │ 表示強制參與。</td></tr>
       </tbody></table></section>
       <section id="help-dialogs" class="help-section"><h3>彈出視窗與確認按鈕</h3><table><tbody>
         <tr><th>建立資料表</th><td>輸入名稱後建立資料表；「取消」會關閉視窗而不作改動。</td></tr><tr><th>儲存查詢</th><td>輸入查詢名稱後儲存或更新 SQL；「取消」會保留編輯器內容但不儲存查詢。</td></tr><tr><th>雲端專案卡</th><td>在「我的專案」中按專案卡即可下載並開啟該版本；「關閉」返回目前專案。</td></tr><tr><th>警告視窗的關閉</th><td>外鍵、輸入格式或範圍檢查不通過時，先查看所列資料，再按「關閉」返回設計頁修正。</td></tr><tr><th>刪除／取代確認</th><td>瀏覽器確認框的「確定」會執行刪除、建立新專案或匯入取代；「取消」會停止操作。</td></tr><tr><th>說明的關閉</th><td>關閉本指南並返回原來的分頁及工作位置。</td></tr>
       </tbody></table></section>
-      <section id="help-tools" class="help-section"><h3>進階操作</h3><p>建立資料表時可選快速建立或自訂欄位。於左方拖曳或按箭嘴排列資料表；在設計頁重新命名。展開「資料表限制與 SQL 預覽」可逐行設定 CHECK 或複合 UNIQUE，並預覽建表語句。設計頁的欄位次序會改變資料表結構。</p><p>資料頁可搜尋及翻頁（每頁 100 列）；「顯示次序」只調整畫面。整表複製包括全部記錄。ER 圖的位置可隨專案儲存。</p><p>執行選取 SQL 可執行反白的陳述式；執行腳本可依次執行多個陳述式，並從清單查看各項結果。可選擇整個腳本失敗時復原，或以唯讀方式練習。用 Ctrl+Space 補全名稱。「載入教學範例」提供 JOIN、分組及子查詢。</p><p>我的專案提供開啟、重新命名、下載及刪除。若刪除目前開啟的雲端專案，本機草稿會保留。其他專案如需備份，請先下載。儲存失敗時可按雲端按鈕重試或下載 JSON。</p></section>
+      <section id="help-tools" class="help-section"><h3>進階操作</h3><p>建立資料表時可選快速建立或自訂欄位。於左方拖曳或按箭嘴排列資料表；在設計頁重新命名。展開「資料表限制與 SQL 預覽」可逐行設定 CHECK 或複合 UNIQUE，並預覽建表語句。設計頁的欄位次序會改變資料表結構。</p><p>資料頁可搜尋及翻頁（每頁 100 列）；「顯示次序」只調整畫面。整表複製包括全部記錄。ER 圖的位置可隨專案儲存。</p><p>執行 SQL 可依次執行多個陳述式，並從清單查看各項結果。可選擇整個腳本失敗時復原，或以唯讀方式練習。用 Ctrl+Space 補全名稱。「載入教學範例」提供 JOIN、分組及子查詢。</p><p>我的專案提供開啟、重新命名、下載及刪除。若刪除目前開啟的雲端專案，本機草稿會保留。其他專案如需備份，請先下載。儲存失敗時可按雲端按鈕重試或下載 JSON。</p></section>
       <section id="help-save" class="help-section"><h3>儲存、備份與 Firebase</h3><p>瀏覽器會自動將 SQLite database bytes 及介面狀態儲存至 IndexedDB。下載的 JSON 可在另一部電腦匯入。登入 Google 後，Firebase Firestore 會把資料庫分成多個 chunk 儲存，毋須 Firebase Storage 或付費 billing plan；目前雲端資料庫上限為 10 MB。</p><p>雲端專案綁定帳戶並有 revision 檢查，避免較舊瀏覽器版本覆蓋較新版本。重要專案仍建議定期下載 JSON 備份。</p></section>
       <section id="help-errors" class="help-section"><h3>驗證、警告與復原</h3><p>SQLite 拒絕編輯或貼上時，系統會顯示錯誤訊息，復原原值，並以淡紅色短暫標示問題儲存格。套用外鍵、TEXT 輸入格式或數值／日期範圍前，系統會先檢查現有資料並列出所有不符合的值。</p><p>外鍵亦會阻止刪除仍被子資料表使用的父記錄，並保護被引用的父欄位不被刪除或取消唯一性。單獨為欄位重新命名時，SQLite 會更新資料庫內的相關定義，已儲存的 SQL 查詢則需自行更新。</p></section>
     </div>
     <div class="dialog-foot"><button id="closeHelpBtn" class="btn primary">關閉</button></div>
   </dialog>
   <div id="toasts" aria-live="polite"></div>
+  <dialog id="addRowDialog" aria-labelledby="addRowTitle">
+    <form method="dialog" id="addRowForm">
+      <div class="dialog-head"><h2 id="addRowTitle">新增列</h2></div>
+      <div id="addRowTabs" class="tabs" role="tablist" aria-label="新增方式">
+        <button id="addSingleTab" class="add-row-tab" type="button" role="tab" aria-selected="true" aria-controls="addSinglePanel" data-add-mode="save">新增單列</button>
+        <button id="addMultipleTab" class="add-row-tab" type="button" role="tab" aria-selected="false" aria-controls="addMultiplePanel" data-add-mode="paste" tabindex="-1">貼上多列</button>
+      </div>
+      <div class="dialog-body">
+        <div id="addSinglePanel" role="tabpanel" aria-labelledby="addSingleTab">
+          <p class="add-row-hint">填寫必填欄位。其餘欄位留空會使用預設值或 NULL。</p>
+          <div id="newRowFields"></div>
+        </div>
+        <div id="addMultiplePanel" role="tabpanel" aria-labelledby="addMultipleTab" hidden>
+          <label for="newRowsPaste">從 Excel／Google Sheets 貼上資料，請勿包含欄位標題。<span id="newRowsColumns"></span></label>
+          <textarea id="newRowsPaste" rows="6" spellcheck="false"></textarea>
+          <p class="add-row-hint">資料會追加到表中。如果有一列不符合限制，整批都不會寫入。</p>
+        </div>
+        <p id="newRowError" role="alert" hidden></p>
+      </div>
+      <div class="dialog-foot"><button class="btn" value="cancel">取消</button><button id="confirmAddRows" class="btn primary" value="save">新增單列</button></div>
+    </form>
+  </dialog>
+  <dialog id="downloadDialog" aria-labelledby="downloadTitle">
+    <div class="dialog-head"><h2 id="downloadTitle">下載專案</h2></div>
+    <div class="dialog-body">
+      <p><button id="downloadJson" class="btn primary">JSON 備份</button><br>可匯入工作室，繼續編輯。</p>
+      <p><button id="downloadReport" class="btn">可查詢 HTML</button><br>下載完整資料、表設計及已儲存 SQL。可在頁尾離線執行新查詢。</p>
+      <p><button id="previewReport" class="btn">唯讀 HTML</button><br>在新分頁預覽完整報告，不下載檔案。</p>
+    </div>
+    <form method="dialog" class="dialog-foot"><button class="btn">取消</button></form>
+  </dialog>
+  <dialog id="resultsDialog" aria-labelledby="resultsDialogTitle">
+    <div class="dialog-head"><h2 id="resultsDialogTitle">SQL 結果</h2><button id="closeResults" class="btn" autofocus>退出全螢幕</button></div>
+  </dialog>
   <script src="./schema-tools.js"></script>
+  <script src="./read-only-report.js"></script>
   <script src="./project-store.js"></script>
   <script type="module" src="./firebase-cloud.js"></script>
   <script>
@@ -153,11 +242,12 @@ ORDER BY name;</textarea></div><div class="params"><h3>查詢參數</h3><div id=
     let cloudApi=null,cloudUser=null,cloudProjectId=null,cloudRevision=0,cloudOwnerUid=null,cloudSaveTimer,cloudSaving=false,cloudConflict=false,cloudDirty=false;
     let deleteMode=false,deleteModeTable=null,selectedRowIds=new Set(),sortTable=null,sortColumn=null,sortDirection="ASC";
     let savedQueries=[],selectedQueryId=null,tableOrder=[];
+    let tableFieldsOpen=false;
     let designBase = [], designStamp = "", originalRules = [];
     let cachedBytes, cachedDb, cloudError = "", workspaceEpoch = 0, cloudTask = null, stateVersion = 0;
     let syncedBytes = null;
     let page = 0, gridTable = null, displayOrders = new Map();
-    let erShowFields=true,erScale=1,erPanX=20,erPanY=20,erWorldWidth=0,erWorldHeight=0,erNeedsFit=true,erPendingFocus=false,erSuppressClick=false,erManualPositions=new Map();
+    let erShowFields=true,erHideJunctions=false,erScale=1,erPanX=20,erPanY=20,erWorldWidth=0,erWorldHeight=0,erNeedsFit=true,erPendingFocus=false,erSuppressClick=false,erManualPositions=new Map();
     const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
     const qi=s=>'"'+String(s).replaceAll('"','""')+'"',html=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
     const uid=()=>crypto?.randomUUID?.()||"f"+Date.now().toString(36)+Math.random().toString(36).slice(2);
@@ -185,7 +275,7 @@ ORDER BY name;</textarea></div><div class="params"><h3>查詢參數</h3><div id=
         Array.isArray(p) && typeof p[0] === "string" && Array.isArray(p[1])));
       page = 0; gridTable = null; designStamp = ""; erNeedsFit = true;
       sqlOutputs=[]; $("#sqlResultList").replaceChildren(); $("#sqlResultList").hidden=true;
-      results = null; $("#copyResultsBtn").classList.add("hidden"); $("#resultsWrap").textContent = "";
+      results = null; $("#expandResults").disabled=true; if($("#resultsDialog").open)$("#resultsDialog").close(); $("#copyResultsBtn").classList.add("hidden"); $("#resultsWrap").textContent = "";
       $("#resultMessage").textContent = "準備執行查詢";
     }
     function changeWorkspace() {
@@ -303,15 +393,78 @@ ORDER BY name;</textarea></div><div class="params"><h3>查詢參數</h3><div id=
     function resetDataSort(){sortTable=null;sortColumn=null;sortDirection="ASC"}
     function sortDataBy(column){if(sortTable===currentTable&&sortColumn===column)sortDirection=sortDirection==="ASC"?"DESC":"ASC";else{sortTable=currentTable;sortColumn=column;sortDirection="ASC"}renderData()}
     function moveTable(name,direction){let ordered=tables(),index=ordered.indexOf(name),next=index+direction;if(index<0||next<0||next>=ordered.length)return;[ordered[index],ordered[next]]=[ordered[next],ordered[index]];tableOrder=ordered;renderTables();save("meta");toast(`已將「${name}」向${direction<0?"上":"下"}移動。`,"ok")}
-    function renderTables(){let ts=tables();if(!ts.length){currentTable=null;$("#tableList").innerHTML='<div class="empty">尚未有資料表</div>'}else{if(!ts.includes(currentTable))currentTable=ts[0];$("#tableList").innerHTML=ts.map((table,index)=>`<div class="table-row"><button class="table-item ${table===currentTable?"active":""}" data-table="${html(table)}"><span class="glyph">▦</span><span class="table-name">${html(table)}</span><span class="count">${count(table)}</span></button><span class="table-order"><button class="table-order-btn" data-move-table="${html(table)}" data-direction="-1" aria-label="將 ${html(table)} 向上移" title="向上移" ${index===0?"disabled":""}>↑</button><button class="table-order-btn" data-move-table="${html(table)}" data-direction="1" aria-label="將 ${html(table)} 向下移" title="向下移" ${index===ts.length-1?"disabled":""}>↓</button></span></div>`).join("");$$(".table-item").forEach(button=>button.onclick=()=>{if(!allowLeaveDesign())return;resetDeleteMode();resetDataSort();if(activeView==="er")erPendingFocus=true;currentTable=button.dataset.table;renderTables();renderView();save("view")});$$(".table-order-btn").forEach(button=>button.onclick=()=>moveTable(button.dataset.moveTable,Number(button.dataset.direction)));wireTableDrag()}showView();if(activeView==="sql")renderSqlSchema()}
+    function renderTables(){let ts=tables();if(!ts.length){currentTable=null;$("#tableList").innerHTML='<div class="empty">尚未有資料表</div>'}else{if(!ts.includes(currentTable))currentTable=ts[0];$("#tableList").innerHTML=ts.map((table,index)=>`<div class="table-row"><button class="table-item ${table===currentTable?"active":""}" data-table="${html(table)}"><span class="glyph">▦</span><span class="table-name">${html(table)}</span><span class="count">${count(table)}</span></button><span class="table-order"><button class="table-order-btn" data-move-table="${html(table)}" data-direction="-1" aria-label="將 ${html(table)} 向上移" title="向上移" ${index===0?"disabled":""}>↑</button><button class="table-order-btn" data-move-table="${html(table)}" data-direction="1" aria-label="將 ${html(table)} 向下移" title="向下移" ${index===ts.length-1?"disabled":""}>↓</button></span>${tableFieldsOpen?sidebarFields(table):""}</div>`).join("");$$(".table-item").forEach(button=>button.onclick=()=>{if(!allowLeaveDesign())return;resetDeleteMode();resetDataSort();if(activeView==="er")erPendingFocus=true;currentTable=button.dataset.table;renderTables();renderView();save("view")});$$(".table-order-btn").forEach(button=>button.onclick=()=>moveTable(button.dataset.moveTable,Number(button.dataset.direction)));wireTableDrag()}showView();if(activeView==="sql")renderSqlSchema()}
     function showView(){$$(".view").forEach(v=>v.classList.remove("active"));$("#"+(!currentTable&&activeView!=="sql"?"welcomeView":activeView+"View")).classList.add("active")}
     function setView(v){if(!allowLeaveDesign())return;resetDeleteMode();if(v==="er"&&activeView!=="er")erNeedsFit=true;activeView=v;$$(".tab").forEach(t=>t.classList.toggle("active",t.dataset.view===v));showView();renderView();save("view")}
     function renderView(){if(activeView==="data"&&currentTable)renderData();if(activeView==="design"&&currentTable)loadDesign();if(activeView==="sql"){renderSqlSchema();parameters()}if(activeView==="er")renderER()}
-    function renderSqlSchema(){let box=$("#sqlSchema");const suggestions=tables().flatMap(t=>[qi(t),...info(t).map(f=>qi(t)+"."+qi(f.name))]);$("#sqlNames").innerHTML=suggestions.map(n=>"<option>"+html(n)+"</option>").join("");if(!currentTable){box.textContent="請在左方選擇資料表以查看欄位。";box.classList.add("empty");return}let columns=info(currentTable).map(field=>field.name);box.textContent=`${currentTable}(${columns.join(", ")})`;box.title=box.textContent;box.classList.remove("empty")}
+    function sidebarFields(table) {
+      return '<ul class="table-fields" aria-label="'+html(table)+' 的欄位">'+info(table).map(f=>'<li>'+html(f.name)+'</li>').join("")+'</ul>';
+    }
+    function renderSqlSchema() {
+      const select=$("#sqlNames"), prior=select.value;
+      const names=tables().flatMap(table=>[
+        {label:table, match:table, value:qi(table)},
+        ...info(table).map(f=>({label:table+"."+f.name, match:f.name, value:qi(table)+"."+qi(f.name)}))
+      ]);
+      select.replaceChildren(...names.map(({label,match,value})=>{
+        const option=new Option(label,value);
+        option.dataset.match=match;
+        return option;
+      }));
+      if (names.some(n=>n.value===prior)) select.value=prior;
+      select.disabled=$("#insertSqlName").disabled=!names.length;
+      if(!names.length) select.add(new Option("沒有資料表",""));
+    }
     // Collects live table, field, key, and relationship metadata for the read-only diagram.
-    function erSchema(){return tables().map(name=>{let unique=uniqueCols(name),relations=foreignKeys(name),meta=info(name),singlePrimary=meta.filter(field=>field.pk).length===1,columns=meta.map(field=>({...field,unique:unique.has(field.name)||(field.pk>0&&singlePrimary),foreign:relations.some(link=>link.from===field.name)}));return{name,columns,relations}})}
+    function erSchema(){
+      return tables().map(name=>{
+        const meta=info(name), links=foreignKeys(name), pk=meta.filter(f=>f.pk).sort((a,b)=>a.pk-b.pk).map(f=>f.name);
+        const indexes=runQuery("PRAGMA index_list("+qi(name)+")").values;
+        const keys=indexes.filter(i=>i[2] && !i[4]).map(i=>
+          runQuery("PRAGMA index_info("+qi(i[1])+")").values.map(r=>r[2])).filter(k=>k.length && k.every(c=>c!==null));
+        if(pk.length) keys.push(pk);
+        const rowKey=pk.length===1 && meta.find(f=>f.name===pk[0]).type.toUpperCase()==="INTEGER" && !indexes.some(i=>i[3]==="pk");
+        const columns=meta.map(f=>({...f,required:f.required || (rowKey && f.pk>0),unique:keys.some(k=>k.length===1 && k[0]===f.name),foreign:links.some(l=>l.from===f.name)}));
+        const groups=new Map();
+        for(const link of links){
+          if(!groups.has(link.id))groups.set(link.id,[]);
+          groups.get(link.id).push(link);
+        }
+        return {name,columns,keys,pk,relations:[...groups.values()].map(group=>{
+          const ordered=group.sort((a,b)=>a.sequence-b.sequence), from=ordered.map(l=>l.from);
+          return {table:ordered[0].table,from,to:ordered.map(l=>l.to),
+            multiple:!keys.some(k=>k.every(c=>from.includes(c))),
+            required:from.every(c=>columns.find(f=>f.name===c)?.required)};
+        })};
+      });
+    }
+    // Foreign keys constrain the child, not whether a parent must have a child.
+    function erModel(schema, hideJunctions) {
+      const byName=new Map(schema.map(t=>[t.name.toLowerCase(),t]));
+      const parentOf=link=>byName.get(link.table.toLowerCase());
+      const hidden=new Set(), relations=[];
+      if(hideJunctions) for(const child of schema){
+        const [left,right]=child.relations;
+        if(child.relations.length!==2 || !left.multiple || !right.multiple)continue;
+        const a=parentOf(left),b=parentOf(right), from=[...left.from,...right.from];
+        if(!a || !b || a===b || a===child || b===child || new Set(from).size!==from.length)continue;
+        if(!child.keys.some(k=>k.length===from.length && k.every(c=>from.includes(c))))continue;
+        if(schema.some(t=>t.relations.some(l=>parentOf(l)===child)))continue;
+        hidden.add(child.name);
+        relations.push({a:a.name,b:b.name,via:child.name,label:child.name,maxA:"M",maxB:"N",requiredA:false,requiredB:false,
+          title:`${a.name} ↔ ${b.name}（中介表：${child.name}）`});
+      }
+      for(const child of schema.filter(t=>!hidden.has(t.name)))for(const link of child.relations){
+        const parent=parentOf(link);
+        if(!parent)continue;
+        const to=link.to.map((col,i)=>col||parent.pk[i]||"?");
+        relations.push({a:parent.name,b:child.name,label:link.from.join(", "),maxA:"1",maxB:link.multiple?"M":"1",
+          requiredA:false,requiredB:link.required,title:`${child.name}(${link.from.join(", ")}) → ${parent.name}(${to.join(", ")})`});
+      }
+      return {entities:schema.filter(t=>!hidden.has(t.name)), relations};
+    }
     // Assigns parent tables to the left and dependent tables to later columns.
-    function erLevels(schema){let byName=new Map(schema.map(table=>[table.name,table])),cache=new Map();function level(name,trail=new Set()){if(cache.has(name))return cache.get(name);if(trail.has(name))return 0;let next=new Set(trail).add(name),parents=(byName.get(name)?.relations||[]).map(link=>link.table).filter(parent=>parent!==name&&byName.has(parent)),value=parents.length?Math.max(...parents.map(parent=>level(parent,next)+1)):0;cache.set(name,value);return value}schema.forEach(table=>level(table.name));return cache}
+    function erLevels(schema){let byName=new Map(schema.map(table=>[table.name,table])),actualName=new Map(schema.map(t=>[t.name.toLowerCase(),t.name])),cache=new Map();function level(name,trail=new Set()){if(cache.has(name))return cache.get(name);if(trail.has(name))return 0;let next=new Set(trail).add(name),parents=(byName.get(name)?.relations||[]).map(link=>actualName.get(link.table.toLowerCase())).filter(parent=>parent!==name&&byName.has(parent)),value=parents.length?Math.max(...parents.map(parent=>level(parent,next)+1)):0;cache.set(name,value);return value}schema.forEach(table=>level(table.name));return cache}
     // Applies the current pan and zoom camera to the diagram world.
     function applyERTransform(){$("#erWorld").style.transform=`translate(${erPanX}px,${erPanY}px) scale(${erScale})`}
     // Fits all generated cards into the visible diagram area.
@@ -321,10 +474,88 @@ ORDER BY name;</textarea></div><div class="params"><h3>查詢參數</h3><div id=
     // Centres the selected table without changing the current zoom level.
     function focusERTable(name){let stage=$("#erStage"),card=$(`.er-card[data-er-table="${CSS.escape(name)}"]`);if(!card)return;erPanX=stage.clientWidth/2-(card.offsetLeft+card.offsetWidth/2)*erScale;erPanY=stage.clientHeight/2-(card.offsetTop+card.offsetHeight/2)*erScale;applyERTransform()}
     // Generates table cards and SVG relationship lines entirely from the SQLite schema.
-    let lastDiagramSchema=[];
-    function renderER(){let schema=erSchema(),world=$("#erWorld"),cards=$("#erCards"),lines=$("#erLines"),cardWidth=erShowFields?270:240,headerHeight=erShowFields?56:76,rowHeight=31,hGap=150,vGap=55,pad=50,levels=erLevels(schema),columns=new Map();schema.forEach(table=>{let level=levels.get(table.name)||0;if(!columns.has(level))columns.set(level,[]);columns.get(level).push(table)});columns.forEach(group=>group.sort((a,b)=>a.name.localeCompare(b.name)));lastDiagramSchema=schema;let positions=new Map(),maxX=0,maxY=0;[...columns.keys()].sort((a,b)=>a-b).forEach(level=>{let y=pad;columns.get(level).forEach(table=>{let height=headerHeight+(erShowFields?table.columns.length*rowHeight:0),autoX=pad+level*(cardWidth+hGap),manual=erManualPositions.get(table.name),x=manual?.x??autoX,placedY=manual?.y??y;positions.set(table.name,{x,y:placedY,width:cardWidth,height,table});y+=height+vGap;maxX=Math.max(maxX,x+cardWidth);maxY=Math.max(maxY,placedY+height)});});erWorldWidth=Math.max(500,maxX+pad);erWorldHeight=Math.max(300,maxY+pad);world.style.width=erWorldWidth+"px";world.style.height=erWorldHeight+"px";world.classList.toggle("compact",!erShowFields);$("#erToggleFieldsBtn").textContent=erShowFields?"隱藏欄位":"顯示欄位";let relationCount=schema.reduce((sum,table)=>sum+table.relations.length,0);$("#erSubtitle").textContent=`${schema.length} 個資料表 · ${relationCount} 個關係 · 根據 SQLite schema 自動產生`;cards.innerHTML=schema.map(table=>{let pos=positions.get(table.name);return `<article class="er-card ${table.name===currentTable?"selected":""}" data-er-table="${html(table.name)}" tabindex="0" role="button" aria-label="選擇資料表 ${html(table.name)}" style="left:${pos.x}px;top:${pos.y}px;height:${pos.height}px"><div class="er-table-name"><span>${html(table.name)}</span><span class="er-table-count">${table.columns.length} 個欄位</span></div>${erShowFields?table.columns.map(field=>{let badges=[];if(field.pk)badges.push('<span class="er-badge">PK</span>');if(field.foreign)badges.push('<span class="er-badge fk">FK</span>');if(field.unique&&!field.pk)badges.push('<span class="er-badge">UQ</span>');if(field.required)badges.push('<span class="er-badge">NN</span>');return `<div class="er-field" title="${html(table.name)}.${html(field.name)}"><span class="er-field-name">${html(field.name)}</span><span class="er-field-type">${html(typeOf(field.type))}</span><span class="er-badges">${badges.join("")}</span></div>`}).join(""):""}</article>`}).join("");let svg=[];schema.forEach(child=>child.relations.forEach(link=>{let childPos=positions.get(child.name),parentPos=positions.get(link.table);if(!childPos||!parentPos)return;let childIndex=Math.max(0,child.columns.findIndex(field=>field.name===link.from)),parent=parentPos.table,parentIndex=Math.max(0,parent.columns.findIndex(field=>field.name===link.to)),same=child.name===link.table,x1,y1,x2,y2,path;if(same){x1=childPos.x+childPos.width;y1=childPos.y+(erShowFields?headerHeight+childIndex*rowHeight+rowHeight/2:childPos.height/2);x2=x1;y2=y1+18;path=`M ${x1} ${y1} C ${x1+75} ${y1},${x1+75} ${y2+55},${x2} ${y2+55} C ${x2-25} ${y2+55},${x2-25} ${y2},${x2} ${y2}`}else{x1=parentPos.x+parentPos.width;y1=parentPos.y+(erShowFields?headerHeight+parentIndex*rowHeight+rowHeight/2:parentPos.height/2);x2=childPos.x;y2=childPos.y+(erShowFields?headerHeight+childIndex*rowHeight+rowHeight/2:childPos.height/2);if(parentPos.x>childPos.x){x1=parentPos.x;x2=childPos.x+childPos.width}let bend=Math.max(55,Math.abs(x2-x1)*.45),direction=x2>=x1?1:-1;path=`M ${x1} ${y1} C ${x1+bend*direction} ${y1},${x2-bend*direction} ${y2},${x2} ${y2}`}let childField=child.columns.find(field=>field.name===link.from),many=!childField?.unique,optional=!childField?.required,nearParent=x1+(x2>=x1?9:-22),nearChild=x2+(x2>=x1?-34:9);svg.push(`<text x="${nearParent}" y="${y1-6}" class="er-cardinality">1</text><text x="${nearChild}" y="${y2-6}" class="er-cardinality">${optional?"0..":""}${many?"N":"1"}</text>`);let selected=child.name===currentTable||link.table===currentTable;svg.push(`<path class="er-link ${selected?"selected":""}" d="${path}"><title>${html(child.name)}.${html(link.from)} → ${html(link.table)}.${html(link.to)}</title></path>`)}));lines.setAttribute("viewBox",`0 0 ${erWorldWidth} ${erWorldHeight}`);lines.setAttribute("width",erWorldWidth);lines.setAttribute("height",erWorldHeight);lines.innerHTML=`<style>.er-cardinality{fill:#765887;font:700 10px Inter,system-ui,sans-serif}</style>${svg.join("")}`;$$(".er-card").forEach(card=>{let select=()=>{if(erSuppressClick){erSuppressClick=false;return}currentTable=card.dataset.erTable;erPendingFocus=true;renderTables();renderER();save("view")};card.onclick=select;setupERCardDrag(card);card.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();select()}}});requestAnimationFrame(()=>{if(erNeedsFit){erNeedsFit=false;erPendingFocus=false;fitER()}else if(erPendingFocus){erPendingFocus=false;focusERTable(currentTable)}else applyERTransform()})}
+    let lastDiagramRelations=[];
+    function renderER(){
+      const {entities:schema,relations}=erModel(erSchema(),erHideJunctions),world=$("#erWorld"),cards=$("#erCards");
+      const cardWidth=erShowFields?270:240,headerHeight=erShowFields?56:76,rowHeight=31,hGap=180,vGap=105,pad=65;
+      const levels=erLevels(schema), columns=new Map(), positions=new Map();
+      // Place the ends of a many-to-many link in separate columns when auto-arranging.
+      for(const r of relations.filter(r=>r.via))if(levels.get(r.a)===levels.get(r.b))levels.set(r.b,levels.get(r.a)+1);
+      for(const table of schema){
+        const level=levels.get(table.name)||0;
+        if(!columns.has(level))columns.set(level,[]);
+        columns.get(level).push(table);
+      }
+      let maxX=0,maxY=0;
+      for(const [level,group] of columns){
+        let y=pad;
+        for(const table of group.sort((a,b)=>a.name.localeCompare(b.name))){
+          const height=headerHeight+(erShowFields?table.columns.length*rowHeight:0),manual=erManualPositions.get(table.name);
+          const x=manual?.x??pad+level*(cardWidth+hGap), placedY=manual?.y??y;
+          positions.set(table.name,{x,y:placedY,width:cardWidth,height});
+          maxX=Math.max(maxX,x+cardWidth);maxY=Math.max(maxY,placedY+height);y+=height+vGap;
+        }
+      }
+      erWorldWidth=Math.max(500,maxX+pad+50);erWorldHeight=Math.max(300,maxY+pad);
+      world.style.width=erWorldWidth+"px";world.style.height=erWorldHeight+"px";
+      world.classList.toggle("compact",!erShowFields);
+      $("#erToggleFieldsBtn").textContent=erShowFields?"隱藏欄位":"顯示欄位";
+      $("#erToggleFieldsBtn").setAttribute("aria-pressed",String(!erShowFields));
+      $("#erToggleJunctionsBtn").textContent=erHideJunctions?"顯示關聯表":"隱藏關聯表";
+      $("#erToggleJunctionsBtn").setAttribute("aria-pressed",String(erHideJunctions));
+      $("#erSubtitle").textContent=`DSE 表示法 · ${schema.length} 個實體 · ${relations.length} 個關係`;
+      cards.innerHTML=schema.map(table=>{let pos=positions.get(table.name);return `<article class="er-card ${table.name===currentTable?"selected":""}" data-er-table="${html(table.name)}" tabindex="0" role="button" aria-label="選擇資料表 ${html(table.name)}" style="left:${pos.x}px;top:${pos.y}px;height:${pos.height}px"><div class="er-table-name"><span>${html(table.name)}</span><span class="er-table-count">${table.columns.length} 個欄位</span></div>${erShowFields?table.columns.map(field=>{let badges=[];if(field.pk)badges.push('<span class="er-badge">PK</span>');if(field.foreign)badges.push('<span class="er-badge fk">FK</span>');if(field.unique&&!field.pk)badges.push('<span class="er-badge">UQ</span>');if(field.required)badges.push('<span class="er-badge">NN</span>');return `<div class="er-field" title="${html(table.name)}.${html(field.name)}"><span class="er-field-name">${html(field.name)}</span><span class="er-field-type">${html(typeOf(field.type))}</span><span class="er-badges">${badges.join("")}</span></div>`}).join(""):""}</article>`}).join("");
+      lastDiagramRelations=relations;
+      redrawERRelationships();
+      $$(".er-card").forEach(card=>{let select=()=>{if(erSuppressClick){erSuppressClick=false;return}currentTable=card.dataset.erTable;erPendingFocus=true;renderTables();renderER();save("view")};card.onclick=select;setupERCardDrag(card);card.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();select()}}});requestAnimationFrame(()=>{if(erNeedsFit){erNeedsFit=false;erPendingFocus=false;fitER()}else if(erPendingFocus){erPendingFocus=false;focusERTable(currentTable)}else applyERTransform()})
+    }
     // Redraws relationship paths from the cards' current positions during dragging.
-    function redrawERRelationships(){let schema=lastDiagramSchema,positions=new Map(),lines=$("#erLines"),headerHeight=erShowFields?56:76,rowHeight=31;schema.forEach(table=>{let card=$(`.er-card[data-er-table="${CSS.escape(table.name)}"]`);if(card)positions.set(table.name,{x:card.offsetLeft,y:card.offsetTop,width:card.offsetWidth,height:card.offsetHeight,table})});let svg=[];schema.forEach(child=>child.relations.forEach(link=>{let childPos=positions.get(child.name),parentPos=positions.get(link.table);if(!childPos||!parentPos)return;let childIndex=Math.max(0,child.columns.findIndex(field=>field.name===link.from)),parentIndex=Math.max(0,parentPos.table.columns.findIndex(field=>field.name===link.to)),same=child.name===link.table,x1,y1,x2,y2,path;if(same){x1=childPos.x+childPos.width;y1=childPos.y+(erShowFields?headerHeight+childIndex*rowHeight+rowHeight/2:childPos.height/2);x2=x1;y2=y1+18;path=`M ${x1} ${y1} C ${x1+75} ${y1},${x1+75} ${y2+55},${x2} ${y2+55} C ${x2-25} ${y2+55},${x2-25} ${y2},${x2} ${y2}`}else{x1=parentPos.x+parentPos.width;y1=parentPos.y+(erShowFields?headerHeight+parentIndex*rowHeight+rowHeight/2:parentPos.height/2);x2=childPos.x;y2=childPos.y+(erShowFields?headerHeight+childIndex*rowHeight+rowHeight/2:childPos.height/2);if(parentPos.x>childPos.x){x1=parentPos.x;x2=childPos.x+childPos.width}let bend=Math.max(55,Math.abs(x2-x1)*.45),direction=x2>=x1?1:-1;path=`M ${x1} ${y1} C ${x1+bend*direction} ${y1},${x2-bend*direction} ${y2},${x2} ${y2}`}let childField=child.columns.find(field=>field.name===link.from),many=!childField?.unique,optional=!childField?.required,nearParent=x1+(x2>=x1?9:-22),nearChild=x2+(x2>=x1?-34:9);svg.push(`<text x="${nearParent}" y="${y1-6}" class="er-cardinality">1</text><text x="${nearChild}" y="${y2-6}" class="er-cardinality">${optional?"0..":""}${many?"N":"1"}</text>`);let selected=child.name===currentTable||link.table===currentTable;svg.push(`<path class="er-link ${selected?"selected":""}" d="${path}"><title>${html(child.name)}.${html(link.from)} → ${html(link.table)}.${html(link.to)}</title></path>`)}));lines.setAttribute("viewBox",`0 0 ${erWorldWidth} ${erWorldHeight}`);lines.setAttribute("width",erWorldWidth);lines.setAttribute("height",erWorldHeight);lines.innerHTML=`<style>.er-cardinality{fill:#765887;font:700 10px Inter,system-ui,sans-serif}</style>${svg.join("")}`}
+    function redrawERRelationships(){
+      const lines=$("#erLines"), positions=new Map(), pairs=new Map();
+      for(const card of $$(".er-card")) positions.set(card.dataset.erTable,
+        {x:parseFloat(card.style.left),y:parseFloat(card.style.top),w:card.offsetWidth,h:card.offsetHeight});
+      for(const link of lastDiagramRelations){
+        const key=JSON.stringify([link.a,link.b].sort());
+        if(!pairs.has(key))pairs.set(key,[]);
+        pairs.get(key).push(link);
+      }
+      const svg=[];
+      for(const group of pairs.values())group.forEach((link,i)=>{
+        const a=positions.get(link.a),b=positions.get(link.b);
+        if(!a||!b)return;
+        const offset=(i-(group.length-1)/2)*58, same=a===b, cx=r=>r.x+r.w/2, cy=r=>r.y+r.h/2;
+        const gapX=Math.abs(cx(a)-cx(b))-(a.w+b.w)/2;
+        const gapY=Math.abs(cy(a)-cy(b))-(a.h+b.h)/2;
+        const horizontal=same || gapX>=86 || (gapY<44 && gapX>=gapY);
+        let p,q,x,y,v,w;
+        if(same){
+          p=[a.x+a.w,cy(a)-16];q=[a.x+a.w,cy(a)+16];x=p[0]+58+i*100;y=cy(a);
+          v=[x-43,y];w=[x,y+22];
+        }else{
+          const ax=cx(a),bx=cx(b),ay=cy(a),by=cy(b);
+          const dir=(horizontal?bx-ax:by-ay)>=0?1:-1;
+          const nudge=(r,size)=>Math.min(Math.max(offset,-r[size]/2+10),r[size]/2-10);
+          p=horizontal?[ax+dir*a.w/2,ay+nudge(a,"h")]:[ax+nudge(a,"w"),ay+dir*a.h/2];
+          q=horizontal?[bx-dir*b.w/2,by+nudge(b,"h")]:[bx+nudge(b,"w"),by-dir*b.h/2];
+          x=(p[0]+q[0])/2+(horizontal?0:offset-(nudge(a,"w")+nudge(b,"w"))/2);
+          y=(p[1]+q[1])/2+(horizontal?offset-(nudge(a,"h")+nudge(b,"h"))/2:0);
+          v=horizontal?[x-43*dir,y]:[x,y-22*dir];w=horizontal?[x+43*dir,y]:[x,y+22*dir];
+        }
+        const arm=(start,end,max,required)=>{
+          const dx=end[0]-start[0],dy=end[1]-start[1],length=Math.hypot(dx,dy)||1;
+          const ux=dx/length,uy=dy/length,d=Math.min(20,length/2);
+          const mx=start[0]+ux*d,my=start[1]+uy*d;
+          const mark=required?`<line class="er-participation" x1="${mx-uy*5}" y1="${my+ux*5}" x2="${mx+uy*5}" y2="${my-ux*5}"/>`:
+            `<circle class="er-participation" cx="${mx}" cy="${my}" r="4"/>`;
+          return `<line class="er-link" x1="${start[0]}" y1="${start[1]}" x2="${end[0]}" y2="${end[1]}"/>${mark}<text class="er-cardinality" x="${mx+(horizontal?0:11)}" y="${my-(horizontal?8:0)}">${max}</text>`;
+        };
+        const selected=[link.a,link.b,link.via].includes(currentTable), label=Array.from(link.label);
+        svg.push(`<g class="er-relationship ${selected?"selected":""}" data-cardinality="${link.maxA}-${link.maxB}"><title>${html(link.title)}</title>${arm(p,v,link.maxA,link.requiredA)}${arm(q,w,link.maxB,link.requiredB)}<polygon class="er-diamond" points="${x-43},${y} ${x},${y-22} ${x+43},${y} ${x},${y+22}"/><text class="er-relation-name" x="${x}" y="${y}">${html(label.length>9?label.slice(0,8).join("")+"…":link.label)}</text></g>`);
+      });
+      lines.setAttribute("viewBox",`0 0 ${erWorldWidth} ${erWorldHeight}`);
+      lines.setAttribute("width",erWorldWidth);lines.setAttribute("height",erWorldHeight);
+      lines.innerHTML=svg.join("");
+    }
     // Lets a table card move in world coordinates while keeping its relationships attached.
     function setupERCardDrag(card){let drag=null;card.onpointerdown=e=>{if(e.button!==0)return;e.stopPropagation();drag={clientX:e.clientX,clientY:e.clientY,left:card.offsetLeft,top:card.offsetTop,moved:false};card.classList.add("dragging");card.setPointerCapture(e.pointerId)};card.onpointermove=e=>{if(!drag)return;let dx=(e.clientX-drag.clientX)/erScale,dy=(e.clientY-drag.clientY)/erScale;if(Math.hypot(dx,dy)>3)drag.moved=true;if(!drag.moved)return;let x=Math.max(20,drag.left+dx),y=Math.max(20,drag.top+dy);card.style.left=x+"px";card.style.top=y+"px";erManualPositions.set(card.dataset.erTable,{x,y});erWorldWidth=Math.max(erWorldWidth,x+card.offsetWidth+50);erWorldHeight=Math.max(erWorldHeight,y+card.offsetHeight+50);$("#erWorld").style.width=erWorldWidth+"px";$("#erWorld").style.height=erWorldHeight+"px";redrawERRelationships()};let finish=e=>{if(!drag)return;let moved=drag.moved;drag=null;card.classList.remove("dragging");if(card.hasPointerCapture(e.pointerId))card.releasePointerCapture(e.pointerId);if(moved){save("meta");erSuppressClick=true;setTimeout(()=>erSuppressClick=false,0)}};card.onpointerup=finish;card.onpointercancel=finish}
     // Enables mouse/touch panning and pointer-centred wheel zooming in the ER canvas.
@@ -336,8 +567,7 @@ ORDER BY name;</textarea></div><div class="params"><h3>查詢參數</h3><div id=
       $("#createDialog").showModal(); $("#tableName").focus();
     }
     function updateEditor() {
-      const editor=$("#sqlEditor"), lines=editor.value.slice(0,editor.selectionStart).split("\n");
-      $("#sqlLine").textContent="第 "+lines.length+" 行，第 "+(lines.at(-1).length+1)+" 字";
+      const editor=$("#sqlEditor");
       $("#lineNumbers").textContent=editor.value.split("\n").map((_,i)=>i+1).join("\n");
     }
     function showOrder() {
@@ -355,6 +585,26 @@ ORDER BY name;</textarea></div><div class="params"><h3>查詢參數</h3><div id=
     }
     function setupStudioTools() {
       for (const event of ["input","change","click"]) $("#designView").addEventListener(event,refreshDraftStatus);
+      $("#toggleTableFields").onclick=()=>{
+        tableFieldsOpen=!tableFieldsOpen;
+        const button=$("#toggleTableFields");
+        button.textContent=tableFieldsOpen?"隱藏欄位":"顯示欄位";
+        button.setAttribute("aria-expanded",String(tableFieldsOpen));
+        $("#tableList").classList.toggle("with-fields",tableFieldsOpen);
+        renderTables();
+      };
+      const resultsDialog=$("#resultsDialog"), resultPanel=$("#sqlResultPanel"), resultLayout=resultPanel.parentElement;
+      $("#expandResults").onclick=()=>{
+        if(!results || resultsDialog.open)return;
+        resultsDialog.append(resultPanel);
+        resultsDialog.showModal();
+        $("#closeResults").focus();
+      };
+      $("#closeResults").onclick=()=>resultsDialog.close();
+      resultsDialog.addEventListener("close",()=>{
+        resultLayout.append(resultPanel);
+        if(!$("#expandResults").disabled)$("#expandResults").focus();
+      });
       $("#renameTable").onclick=renameTable;$("#anotherField").onclick=addCustomField;
       $("#createMode").onchange=()=>$("#customFields").hidden=$("#createMode").value!=="custom";
       $("#gridSearch").oninput=()=>{page=0;resetDeleteMode();renderData()};
@@ -362,17 +612,15 @@ ORDER BY name;</textarea></div><div class="params"><h3>查詢參數</h3><div id=
       $("#nextPage").onclick=()=>{page++;resetDeleteMode();renderData()};
       $("#columnOrder").onclick=showOrder;
       $("#previewDesign").onclick=()=>{try{const f=simpleRename();$("#ddlPreview").textContent=f ? renameColumnSQL(f)+";" : "CREATE TABLE "+qi(currentTable)+" (\n  "+designPlan().join(",\n  ")+"\n);"}catch(e){$("#ddlPreview").textContent=e.message}};
-      $("#runScript").onclick=()=>runSQL("script");
       $("#sqlResultList").onchange=showSqlOutput;
       const editor=$("#sqlEditor");
       $("#insertSqlName").onclick=()=>{const value=$("#sqlNames").value;if(value){editor.setRangeText(value,editor.selectionStart,editor.selectionEnd,"end");editor.oninput();editor.focus()}};
-      editor.onkeyup=editor.onclick=updateEditor;
       editor.onscroll=()=>$("#lineNumbers").scrollTop=editor.scrollTop;
       editor.addEventListener("keydown",e=>{
         if(e.ctrlKey && e.code==="Space"){
           e.preventDefault();
           const prefix=editor.value.slice(0,editor.selectionStart).match(/[\w\u0080-\uFFFF]+$/u)?.[0]||"";
-          const match=[...$("#sqlNames").options].find(o=>o.value.split(".").at(-1).slice(1).toLowerCase().startsWith(prefix.toLowerCase()));
+          const match=[...$("#sqlNames").options].find(o=>o.dataset.match?.toLowerCase().startsWith(prefix.toLowerCase()));
           if(match){editor.setRangeText(match.value,editor.selectionStart-prefix.length,editor.selectionEnd,"end");editor.oninput()}
         }
       });
@@ -590,16 +838,141 @@ ORDER BY name;</textarea></div><div class="params"><h3>查詢參數</h3><div id=
         updateDeleteControls();return;
       }
       if(!gridAlias)return;
-      $$(".cell").forEach(cell=>{cell.onkeydown=event=>{if(event.key==="Enter"){event.preventDefault();cell.blur()}};cell.onblur=()=>commitDataCell(cell,cell.textContent,meta);cell.onpaste=event=>paste(event,cell,cols,meta)});
+      $$(".cell").forEach(cell=>{cell.onkeydown=event=>{if(event.key==="Enter"){event.preventDefault();cell.blur()}};let original=cell.textContent;cell.onblur=()=>{if(cell.textContent!==original && commitDataCell(cell,cell.textContent,meta))original=cell.textContent};cell.onpaste=event=>paste(event,cell,cols,meta)});
       $$(".data-date-picker").forEach(picker=>picker.onchange=()=>{let cell=picker.closest("td").querySelector(".cell");commitDataCell(cell,picker.value,meta)});
       updateDeleteControls();
     }
     function confirmDeleteRows(){let ids=[...selectedRowIds];if(!ids.length)return;try{db.run("BEGIN");ids.forEach(rid=>db.run(`DELETE FROM ${qi(currentTable)} WHERE ${gridAlias}=?`,[rid]));db.run("COMMIT");resetDeleteMode();renderTables();renderData();save();toast(`已刪除 ${ids.length} 列。`,"ok")}catch(e){try{db.run("ROLLBACK")}catch{}toast("無法刪除列："+friendlyDbError(e.message),"error")}}
-    function addRow(){try{db.run(`INSERT INTO ${qi(currentTable)} DEFAULT VALUES`);renderTables();renderData();save()}catch(e){toast("無法新增空白列："+friendlyDbError(e.message),"error")}}
+    let insertTable="", insertFields=[], addMode="save";
+    function setAddMode(mode){
+      addMode=mode;
+      for(const tab of $$("#addRowTabs [role=tab]")){
+        const selected=tab.dataset.addMode===mode;
+        tab.setAttribute("aria-selected",String(selected));
+        tab.tabIndex=selected?0:-1;
+        document.getElementById(tab.getAttribute("aria-controls")).hidden=!selected;
+      }
+      const button=$("#confirmAddRows");
+      button.value=mode;
+      button.textContent=mode==="paste"?"附加貼上的列":"新增單列";
+      $("#newRowError").hidden=true;
+    }
+    $("#addRowTabs").onclick=event=>{
+      const tab=event.target.closest("[data-add-mode]");
+      if(tab && tab.dataset.addMode!==addMode)setAddMode(tab.dataset.addMode);
+    };
+    $("#addRowTabs").onkeydown=event=>{
+      if(!["ArrowLeft","ArrowRight","Home","End"].includes(event.key))return;
+      event.preventDefault();
+      const next=event.key==="Home"?"save":event.key==="End"?"paste":addMode==="save"?"paste":"save";
+      setAddMode(next);
+      $("#addRowTabs [aria-selected=true]").focus();
+    };
+    function addRow(){
+      insertTable=currentTable;
+      const fields=runQuery("SELECT name,type,\"notnull\",dflt_value,pk FROM pragma_table_xinfo(?, 'main') WHERE hidden=0",[insertTable]).values;
+      const hasKeyIndex=runQuery("PRAGMA index_list("+qi(insertTable)+")").values.some(r=>r[3]==="pk");
+      const rowKey=fields.find(([name,type,required,def,pk])=>pk && type.toUpperCase()==="INTEGER" && !hasKeyIndex)?.[0];
+      const order=displayOrders.get(insertTable)||[];
+      insertFields=fields.map(([name,type,required,def,pk])=>({name,type:type||"TEXT",def,required:(required||pk)&&def===null&&name!==rowKey}));
+      insertFields.sort((a,b)=>(order.includes(a.name)?order.indexOf(a.name):Infinity)-(order.includes(b.name)?order.indexOf(b.name):Infinity));
+      $("#addRowTitle").textContent="新增列 · "+insertTable;
+      $("#newRowFields").innerHTML=insertFields.map(f=>`<label>${html(f.name)}${f.required?"（必填）":""}<input aria-required="${Boolean(f.required)}" placeholder="${html(f.def??f.type)}"></label>`).join("");
+      $("#newRowsColumns").textContent="欄位次序："+insertFields.map(f=>f.name).join("、");
+      $("#newRowsPaste").value="";
+      setAddMode("save");
+      $("#addRowDialog").showModal();
+      $("#newRowFields input")?.focus();
+    }
+    function insertRecord(table, available, raw, full=available){
+      if(raw.length>available.length)throw Error("貼上的欄數超過可寫入的欄位。");
+      const pairs=raw.map((value,i)=>[available[i],value]).filter(([,v])=>v!=="")
+        .map(([field,v])=>[field,parseValue(v,field.type)]);
+      for(const field of full)if(field.required&&!pairs.some(([f,v])=>f===field&&v!==null))
+        throw Error("請填寫必填欄位「"+field.name+"」。");
+      if(pairs.length){
+        db.run("INSERT OR ABORT INTO "+qi(table)+" ("+pairs.map(([f])=>qi(f.name)).join(",")+
+          ") VALUES ("+pairs.map(()=>"?").join(",")+")",pairs.map(([,v])=>v));
+      }else db.run("INSERT OR ABORT INTO "+qi(table)+" DEFAULT VALUES");
+      if(!db.getRowsModified())throw Error("SQLite 沒有新增這筆記錄。");
+    }
+    function addRowSubmit(event){
+      if(event.submitter?.value==="cancel")return;
+      const action=addMode;
+      event.preventDefault();
+      let index=0, started=false;
+      try{
+        const input=$("#newRowsPaste").value;
+        if(action==="paste"&&!input.trim())throw Error("請先貼上要新增的資料。");
+        const rows=action==="paste"?parseSheet(input):[$$("#newRowFields input").map(cell=>cell.value)];
+        db.run("SAVEPOINT studio_add");started=true;
+        for(const values of rows){index++;insertRecord(insertTable,insertFields,values)}
+        db.run("RELEASE studio_add");started=false;
+        $("#addRowDialog").close();
+        if($("#gridSearch").value)$("#gridSearch").value="";
+        page=Infinity;resetDataSort();renderTables();renderData();save();
+        toast("已新增 "+rows.length+" 列。","ok");
+      }catch(error){
+        if(started)try{db.run("ROLLBACK TO studio_add; RELEASE studio_add")}catch{}
+        $("#newRowError").textContent=(action==="paste"&&index?"第 "+index+" 列：":"")+friendlyDbError(error.message);
+        $("#newRowError").hidden=false;
+      }
+    }
     function tsvValue(value){if(value===null||value===undefined)return "";if(value instanceof Uint8Array)return `[BLOB ${value.byteLength} bytes]`;let text=String(value);return /["\t\r\n]/.test(text)?`"${text.replaceAll('"','""')}"`:text}
     function toTSV(columns,rows){return [columns,...rows].map(row=>row.map(tsvValue).join("\t")).join("\n")}
     async function copyWholeTable(){if(!currentTable)return;try{let data=runQuery(`SELECT * FROM ${qi(currentTable)}`);await navigator.clipboard.writeText(toTSV(data.columns,data.values));toast(`已複製欄位名稱及 ${data.values.length} 列資料。`,"ok")}catch(e){toast("無法複製資料表："+friendlyDbError(e.message),"error")}}
-    function paste(e,start,cols,meta){let text=e.clipboardData.getData("text/plain");if(!text.includes("\t")&&!text.includes("\n"))return;e.preventDefault();let rows=text.replace(/\r/g,"").replace(/\n$/,"").split("\n").map(r=>r.split("\t")),sr=+start.dataset.row,sc=+start.dataset.col;if(sr+rows.length>$$("#gridWrap tbody tr").length&&(!$("#nextPage").disabled||$("#gridSearch").value.trim()))return toast("貼上範圍超出目前顯示的記錄；請分頁貼上或先清除搜尋。","error");try{db.run("BEGIN");rows.forEach((vals,ri)=>{let cell=document.querySelector(`.cell[data-row="${sr+ri}"][data-col="0"]`),rid;if(cell)rid=cell.closest("tr").dataset.rid;else{db.run(`INSERT INTO ${qi(currentTable)} DEFAULT VALUES`);rid=runQuery("SELECT CAST(last_insert_rowid() AS TEXT)").values[0][0]}vals.forEach((raw,ci)=>{let index=sc+ci;if(index>=cols.length)return;let f=meta.find(x=>x.name===cols[index]);db.run(`UPDATE ${qi(currentTable)} SET ${qi(f.name)}=? WHERE ${gridAlias}=?`,[parseValue(raw,f.type),rid])})});db.run("COMMIT");renderTables();renderData();save();toast(`已貼上 ${rows.length} 列。`,"ok")}catch(err){try{db.run("ROLLBACK")}catch{}toast("已取消貼上："+friendlyDbError(err.message),"error");flashInvalidCell(start)}}
+    // Excel and Google Sheets export quoted fields for tabs, quotes and line breaks.
+    function parseSheet(text) {
+      const rows=[];let row=[],field="",quoted=false;
+      const endField=()=>{row.push(field);field=""};
+      const endRow=()=>{endField();rows.push(row);row=[]};
+      for(let i=0;i<text.length;i++){
+        const c=text[i], next=text[i+1];
+        if(quoted){
+          if(c==='"'&&next==='"'){field+='"';i++}
+          else if(c==='"' && (next===undefined || /[\t\r\n]/.test(next)))quoted=false;
+          else field+=c;
+        }else if(c==='"'&&field==="")quoted=true;
+        else if(c==="\t")endField();
+        else if(c==="\n"||c==="\r"){if(c==="\r"&&next==="\n")i++;endRow()}
+        else field+=c;
+      }
+      if(quoted)throw Error("貼上的資料含有未結束的引號。");
+      if(row.length || field!=="" || !/[\r\n]$/.test(text))endRow();
+      return rows;
+    }
+    function paste(e,start,cols,meta){
+      const text=e.clipboardData?.getData("text/plain")||"";
+      if(!/[\t\r\n]/.test(text))return;
+      e.preventDefault();
+      const sr=Number(start.dataset.row),sc=Number(start.dataset.col), displayed=$$("#gridWrap tbody tr");
+      const fields=cols.slice(sc).map(c=>meta.find(f=>f.name===c));
+      let began=false,index=0;
+      try{
+        const rows=parseSheet(text);
+        if(sr+rows.length>displayed.length && (!$("#nextPage").disabled||$("#gridSearch").value.trim()))
+          throw Error("貼上範圍超出目前顯示的記錄。如要追加資料，請用「新增列」的貼上功能。");
+        db.run("SAVEPOINT studio_paste");began=true;
+        for(const values of rows){
+          const target=displayed[sr+index++];
+          if(values.length>fields.length)throw Error("貼上的欄數超出資料表範圍。");
+          if(!target){
+            insertRecord(currentTable,fields,values);
+            continue;
+          }
+          const set=values.map((_,i)=>qi(fields[i].name)+"=?").join(",");
+          const args=values.map((value,i)=>parseValue(value,fields[i].type));
+          db.run("UPDATE OR ABORT "+qi(currentTable)+" SET "+set+" WHERE "+gridAlias+"=?",[...args,target.dataset.rid]);
+          if(!db.getRowsModified())throw Error("SQLite 沒有更新這筆記錄。");
+        }
+        db.run("RELEASE studio_paste");began=false;
+        renderTables();renderData();save();toast("已貼上 "+rows.length+" 列。","ok");
+      }catch(error){
+        if(began)try{db.run("ROLLBACK TO studio_paste; RELEASE studio_paste")}catch{}
+        toast("已取消貼上"+(index?"（第 "+index+" 列）":"")+"："+friendlyDbError(error.message),"error");
+        flashInvalidCell(displayed[sr+Math.max(0,index-1)]?.querySelector('.cell[data-col="'+sc+'"]')||start);
+      }
+    }
     function paramCount(sql){let n=0,q=null,line=false,block=false;for(let i=0;i<sql.length;i++){let c=sql[i],d=sql[i+1];if(line){if(c==="\n")line=false;continue}if(block){if(c==="*"&&d==="/"){block=false;i++}continue}if(!q&&c==="-"&&d==="-"){line=true;i++;continue}if(!q&&c==="/"&&d==="*"){block=true;i++;continue}if(q){if(c===q){if(d===q)i++;else q=null}continue}if(c==="["){q="]";continue}if(c==="'"||c==='"'||c==="`"){q=c;continue}if(c==="?")n++}return n}
     function normalizeSavedQueries(items){let seen=new Set();return(Array.isArray(items)?items:[]).slice(0,10).map((item,index)=>{let id=String(item?.id||uid());while(seen.has(id))id=uid();seen.add(id);return{id,name:String(item?.name||`查詢 ${index+1}`).trim().slice(0,60)||`查詢 ${index+1}`,sql:String(item?.sql||"").slice(0,20000)}})}
     function renderSavedQueries(){let select=$("#savedQuerySelect");if(!savedQueries.some(query=>query.id===selectedQueryId))selectedQueryId=null;select.innerHTML=`<option value="">已儲存的查詢 (${savedQueries.length}/10)</option>`+savedQueries.map(query=>`<option value="${html(query.id)}">${html(query.name)}</option>`).join("");select.value=selectedQueryId||"";$("#deleteSavedQueryBtn").classList.toggle("hidden",!selectedQueryId);$("#saveQueryBtn").textContent=selectedQueryId?"更新已儲存查詢":"儲存查詢"}
@@ -617,14 +990,15 @@ ORDER BY name;</textarea></div><div class="params"><h3>查詢參數</h3><div id=
     function showSqlOutput() {
       const item=sqlOutputs[Number($("#sqlResultList").value)] || sqlOutputs.at(-1);
       results=item?.columns.length ? item : null;
+      $("#expandResults").disabled=!results;
       $("#copyResultsBtn").classList.toggle("hidden",!results);
       $("#resultsWrap").innerHTML=results ? '<table class="results"><thead><tr>'+results.columns.map(c=>"<th>"+html(c)+"</th>").join("")+'</tr></thead><tbody>'+results.values.map(row=>"<tr>"+row.map(v=>"<td>"+(v===null?"NULL":html(v))+"</td>").join("")+"</tr>").join("")+"</tbody></table>" : "";
     }
-    function runSQL(mode="selected") {
-      const editor=$("#sqlEditor"), script=mode==="script", selected=!script && editor.selectionStart!==editor.selectionEnd;
+    function runSQL() {
+      const editor=$("#sqlEditor"), selected=editor.selectionStart!==editor.selectionEnd;
       const sql=selected?editor.value.slice(editor.selectionStart,editor.selectionEnd):editor.value;
       if(!sql.trim())return;
-      const atomic=script && $("#atomicSql").checked, readonly=$("#readOnlySql").checked;
+      const atomic=$("#atomicSql").checked, readonly=$("#readOnlySql").checked;
       let offset=selected?paramCount(editor.value.slice(0,editor.selectionStart)):0;
       const started=performance.now();let practice=null, wrote=false, began=false, failure="", completed=0;
       sqlOutputs=[];
@@ -635,9 +1009,8 @@ ORDER BY name;</textarea></div><div class="params"><h3>查詢參數</h3><div id=
         const statements=runner.iterateStatements(sql);
         try {
           for(const st of statements){
-            if (!script && statements.getRemainingSQL().replace(/\/\*[\s\S]*?\*\/|--[^\n]*|[;\s]+/g,"")) throw Error("請選取一個陳述式，或按「執行腳本」。");
             const text=st.getSQL(), keyword=text.replace(/^(?:\s|;|--[^\n]*(?:\n|$)|\/\*[\s\S]*?\*\/)+/g,"").match(/^\w+/)?.[0]?.toUpperCase();
-            if(["BEGIN","COMMIT","END","ROLLBACK","SAVEPOINT","RELEASE"].includes(keyword))throw Error("請使用「腳本失敗時全部復原」管理交易。");
+            if(["BEGIN","COMMIT","END","ROLLBACK","SAVEPOINT","RELEASE"].includes(keyword))throw Error("請使用「失敗時全部復原」管理交易。");
             if(readonly && !["SELECT","WITH","EXPLAIN","VALUES"].includes(keyword))throw Error("唯讀練習只可執行查詢。");
             const n=paramCount(text); if(n){st.bind(values(offset,n));offset+=n}
             const columns=st.getColumnNames(), rows=[];
@@ -659,17 +1032,73 @@ ORDER BY name;</textarea></div><div class="params"><h3>查詢參數</h3><div id=
       showSqlOutput();
     }
     function bytes64(bytes){let s="",z=0x8000;for(let i=0;i<bytes.length;i+=z)s+=String.fromCharCode(...bytes.subarray(i,i+z));return btoa(s)}function from64(s){let x=atob(s),b=new Uint8Array(x.length);for(let i=0;i<x.length;i++)b[i]=x.charCodeAt(i);return b}
+    function downloadBlob(blob, name, extension) {
+      const url=URL.createObjectURL(blob), a=document.createElement("a");
+      a.href=url;
+      a.download=(name||"資料庫").replace(/[\\/:*?"<>|]/g,"_")+extension;
+      a.click();
+      setTimeout(()=>URL.revokeObjectURL(url),1000);
+    }
     function backupFile(name, bytes, ui) {
       const data={format:"ict-browser-db",version:1,exportedAt:new Date().toISOString(),project:{name},database:bytes64(bytes),ui};
-      const url=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:"application/json"}));
-      const a=document.createElement("a");a.href=url;a.download=(name||"資料庫").replace(/[\\/:*?"<>|]/g,"_")+".json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+      downloadBlob(new Blob([JSON.stringify(data)],{type:"application/json"}),name,".json");
     }
     function download(){backupFile($("#projectName").value,snapshotBytes(),uiState());toast("已下載 JSON 備份。","ok")}
+    let reportEngine;
+    function loadReportEngine(){
+      if(!reportEngine){
+        const pinned=[
+          ["sql-wasm.js","sha256-aUyls2qj5ucfQXgZ1985C2U0NmX8+lxpAVyjPZPSkbM="],
+          ["sql-wasm.wasm","sha256-BzQVXIPkk5g9Hy/1sJpPq241oy6UScfk5UV1ZDn2LXM="]
+        ];
+        reportEngine=Promise.all(pinned.map(async ([file,integrity],i)=>{
+          const response=await fetch(CDN+file,{integrity});
+          if(!response.ok)throw Error("無法取得離線 SQL 引擎。請檢查網絡後再試。");
+          return i===0?response.text():new Uint8Array(await response.arrayBuffer());
+        })).catch(error=>{reportEngine=null;throw error});
+      }
+      return reportEngine;
+    }
+    function makeTeacherReport(name, engine){
+      const snapshot=snapshotBytes();
+      return StudioReport.build(db,{name,order:tables(),queries:savedQueries,
+        runtime:engine?{...engine,snapshot}:null,openSnapshot:()=>new SQL.Database(snapshot),validation:table=>{
+          const rules=new Map(inputMasks(table));
+          for(const [field,{min,max}] of inputRanges(table)){
+            rules.set(field,[min!=="" && "最小："+min,max!=="" && "最大："+max].filter(Boolean).join("；"));
+          }
+          return rules;
+        }});
+    }
+    function openTeacherPreview(){
+      try{
+        const name=$("#projectName").value.trim() || "未命名資料庫";
+        const url=URL.createObjectURL(makeTeacherReport(name));
+        const link=document.createElement("a");
+        link.href=url;link.target="_blank";link.rel="noopener";
+        link.click();
+        setTimeout(()=>URL.revokeObjectURL(url),60000);
+      }catch(error){toast("無法開啟唯讀預覽："+friendlyDbError(error.message),"error")}
+    }
+    async function downloadQueryable(){
+      const button=$("#downloadReport"), origin=db;
+      if(!origin || button.disabled)return;
+      button.disabled=true;
+      try{
+        const name=$("#projectName").value.trim() || "未命名資料庫";
+        const [loader,wasm]=await loadReportEngine();
+        if(db!==origin)throw Error("目前專案已切換，請重新下載。");
+        const report=makeTeacherReport(name,{loader,wasm});
+        downloadBlob(report,name+" - 可查詢",".html");
+        toast("已下載可查詢 HTML。","ok");
+      }catch(error){toast("無法匯出 HTML："+friendlyDbError(error.message),"error")}
+      finally{button.disabled=false}
+    }
     async function upload(file){const origin=db, epoch=workspaceEpoch;try{let o=JSON.parse(await file.text());if(!["ict-browser-db","browser-db-studio"].includes(o.format)||!o.database)throw Error("不支援此資料庫專案格式。");let next=new SQL.Database(from64(o.database));next.exec("PRAGMA schema_version");enableForeignKeys(next);if(db!==origin||epoch!==workspaceEpoch){next.close();return}if(!confirm(`是否以「${o.project?.name||file.name}」取代目前專案？`)){next.close();return}clearTimeout(cloudSaveTimer);cloudDirty=false;changeWorkspace();restoreLayout(o.ui);resetDeleteMode();resetDataSort();db.close();db=next;cloudProjectId=null;cloudRevision=0;cloudOwnerUid=null;cloudConflict=false;$("#projectName").value=o.project?.name||"已匯入的資料庫";currentTable=o.ui?.currentTable||null;activeView=o.ui?.activeView||"data";$("#sqlEditor").value=o.ui?.sql??"";savedQueries=normalizeSavedQueries(o.ui?.savedQueries);selectedQueryId=o.ui?.selectedQueryId||null;tableOrder=Array.isArray(o.ui?.tableOrder)?o.ui.tableOrder.map(String):[];parameters();renderSavedQueries();$$(".tab").forEach(t=>t.classList.toggle("active",t.dataset.view===activeView));renderTables();renderView();updateCloudUI();save();toast("已匯入專案。","ok")}catch(e){toast("匯入失敗："+e.message,"error")}$("#fileInput").value=""}
     function fresh(){if(!confirm("是否建立新的空白專案？如需保留目前內容，請先下載備份。"))return;changeWorkspace();restoreLayout({});clearTimeout(cloudSaveTimer);cloudDirty=false;resetDeleteMode();resetDataSort();db.close();db=new SQL.Database();enableForeignKeys();currentTable=null;activeView="data";cloudProjectId=null;cloudRevision=0;cloudOwnerUid=null;cloudConflict=false;savedQueries=[];selectedQueryId=null;tableOrder=[];$("#projectName").value="未命名資料庫";$("#sqlEditor").value="SELECT * FROM sqlite_master\nWHERE type = ?\nORDER BY name;";renderSavedQueries();$$(".tab").forEach(t=>t.classList.toggle("active",t.dataset.view==="data"));parameters();renderTables();updateCloudUI();save();return true}
     async function init(){try{SQL=await initSqlJs({locateFile:f=>CDN+f});let s=await restore().catch(()=>null);db=s?.bytes?new SQL.Database(new Uint8Array(s.bytes)):new SQL.Database();enableForeignKeys();if(s){restoreLayout(s);$("#projectName").value=s.name||"未命名資料庫";currentTable=s.currentTable||null;activeView=s.activeView||"data";$("#sqlEditor").value=s.sql??$("#sqlEditor").value;savedQueries=normalizeSavedQueries(s.savedQueries);selectedQueryId=s.selectedQueryId||null;tableOrder=Array.isArray(s.tableOrder)?s.tableOrder.map(String):[];cloudProjectId=s.cloudProjectId||null;cloudRevision=Number(s.cloudRevision||0);cloudOwnerUid=s.cloudOwnerUid||null}if(cloudUser&&cloudOwnerUid&&cloudOwnerUid!==cloudUser.uid){cloudProjectId=null;cloudRevision=0;cloudOwnerUid=null;cloudConflict=false}renderSavedQueries();$$(".tab").forEach(t=>t.classList.toggle("active",t.dataset.view===activeView));parameters();renderTables();renderView();updateCloudUI();$("#saveState").textContent=s?"已從本機還原":"準備就緒";$("#sizeState").textContent=(snapshotBytes().byteLength/1048576).toFixed(2)+" / 10 MiB";$("#loader").classList.add("hidden")}catch(e){$("#loader").innerHTML='<div><strong style="color:#812f43">無法載入資料庫引擎</strong><div style="margin-top:6px;color:var(--muted)">請檢查網絡連線並重新載入。</div></div>'}}
-    setupERInteractions();$("#erToggleFieldsBtn").onclick=()=>{erShowFields=!erShowFields;erNeedsFit=true;renderER()};$("#erZoomOutBtn").onclick=()=>zoomER(.82);$("#erZoomInBtn").onclick=()=>zoomER(1.22);$("#erFitBtn").onclick=fitER;$("#erRefreshBtn").onclick=()=>{erManualPositions.clear();save("meta");erNeedsFit=true;renderER()};window.addEventListener("resize",()=>{if(activeView==="er")fitER()});
-    $$(".tab").forEach(t=>t.onclick=()=>setView(t.dataset.view));$("[data-open-create]").onclick=openCreate;$("#addTableBtn").onclick=openCreate;$("#createForm").onsubmit=e=>{if(e.submitter?.value==="default"){e.preventDefault();createTable()}};$("#queryForm").onsubmit=e=>{if(e.submitter?.value==="default"){e.preventDefault();commitSavedQuery()}};$("#addFieldBtn").onclick=()=>{fields.push({id:uid(),original:null,name:"new_field",type:"TEXT",pk:false,required:false,unique:false,def:"",mask:"",foreign:false,refTable:"",refColumn:""});renderFields()};$("#applyBtn").onclick=applyDesign;$("#deleteTableBtn").onclick=()=>{if(currentTable&&confirm(`是否刪除資料表「${currentTable}」及其所有資料？`)){try{db.run(`DROP TABLE ${qi(currentTable)}`);currentTable=null;renderTables();renderView();save()}catch(e){toast("無法刪除資料表："+friendlyDbError(e.message),"error")}}};$("#addRowBtn").onclick=addRow;$("#refreshBtn").onclick=renderData;$("#copyTableBtn").onclick=copyWholeTable;$("#deleteRowsBtn").onclick=startDeleteMode;$("#confirmDeleteRowsBtn").onclick=confirmDeleteRows;$("#cancelDeleteRowsBtn").onclick=()=>{resetDeleteMode();renderData()};$("#savedQuerySelect").onchange=selectSavedQuery;$("#saveQueryBtn").onclick=saveCurrentQuery;$("#deleteSavedQueryBtn").onclick=deleteSavedQuery;$("#sqlEditor").oninput=()=>{parameters();save("meta")};$("#sqlEditor").onkeydown=e=>{if((e.ctrlKey||e.metaKey)&&e.key==="Enter"){e.preventDefault();runSQL()}};$("#runSqlBtn").onclick=runSQL;$("#clearSqlBtn").onclick=()=>{selectedQueryId=null;$("#sqlEditor").value="";parameters();updateEditor();renderSavedQueries();save("meta");$("#sqlEditor").focus()};$("#copyResultsBtn").onclick=async()=>{if(results){await navigator.clipboard.writeText(toTSV(results.columns,results.values));toast("已複製查詢結果。","ok")}};$("#projectName").oninput=()=>save("meta");$("#downloadBtn").onclick=download;$("#importBtn").onclick=()=>$("#fileInput").click();$("#fileInput").onchange=e=>e.target.files[0]&&upload(e.target.files[0]);$("#newBtn").onclick=fresh;$("#authBtn").onclick=async()=>{if(!cloudApi)return toast("尚未設定 Firebase。","error");try{cloudUser?await cloudApi.signOut():await cloudApi.signIn()}catch(e){toast(e.message,"error")}};$("#cloudSaveBtn").onclick=()=>saveCloud(false);$("#cloudProjectsBtn").onclick=openCloudProjects;$("#closeProjectsBtn").onclick=()=>$("#projectsDialog").close();$("#closeFkWarningBtn").onclick=()=>$("#fkWarningDialog").close();$("#closeMaskWarningBtn").onclick=()=>$("#maskWarningDialog").close();$("#helpBtn").onclick=()=>$("#helpDialog").showModal();$("#closeHelpBtn").onclick=()=>$("#helpDialog").close();$$(".help-nav a").forEach(link=>link.onclick=e=>{e.preventDefault();$(link.getAttribute("href"))?.scrollIntoView({block:"start"})});setupStudioTools();init();
+    setupERInteractions();$("#erToggleFieldsBtn").onclick=()=>{erShowFields=!erShowFields;erNeedsFit=true;renderER()};$("#erToggleJunctionsBtn").onclick=()=>{erHideJunctions=!erHideJunctions;erNeedsFit=true;renderER()};$("#erZoomOutBtn").onclick=()=>zoomER(.82);$("#erZoomInBtn").onclick=()=>zoomER(1.22);$("#erFitBtn").onclick=fitER;$("#erRefreshBtn").onclick=()=>{erManualPositions.clear();save("meta");erNeedsFit=true;renderER()};window.addEventListener("resize",()=>{if(activeView==="er")fitER()});
+    $$(".tab").forEach(t=>t.onclick=()=>setView(t.dataset.view));$("[data-open-create]").onclick=openCreate;$("#addTableBtn").onclick=openCreate;$("#createForm").onsubmit=e=>{if(e.submitter?.value==="default"){e.preventDefault();createTable()}};$("#queryForm").onsubmit=e=>{if(e.submitter?.value==="default"){e.preventDefault();commitSavedQuery()}};$("#addFieldBtn").onclick=()=>{fields.push({id:uid(),original:null,name:"new_field",type:"TEXT",pk:false,required:false,unique:false,def:"",mask:"",foreign:false,refTable:"",refColumn:""});renderFields()};$("#applyBtn").onclick=applyDesign;$("#deleteTableBtn").onclick=()=>{if(currentTable&&confirm(`是否刪除資料表「${currentTable}」及其所有資料？`)){try{db.run(`DROP TABLE ${qi(currentTable)}`);currentTable=null;renderTables();renderView();save()}catch(e){toast("無法刪除資料表："+friendlyDbError(e.message),"error")}}};$("#addRowBtn").onclick=addRow;$("#addRowForm").onsubmit=addRowSubmit;$("#refreshBtn").onclick=renderData;$("#copyTableBtn").onclick=copyWholeTable;$("#deleteRowsBtn").onclick=startDeleteMode;$("#confirmDeleteRowsBtn").onclick=confirmDeleteRows;$("#cancelDeleteRowsBtn").onclick=()=>{resetDeleteMode();renderData()};$("#savedQuerySelect").onchange=selectSavedQuery;$("#saveQueryBtn").onclick=saveCurrentQuery;$("#deleteSavedQueryBtn").onclick=deleteSavedQuery;$("#sqlEditor").oninput=()=>{parameters();save("meta")};$("#sqlEditor").onkeydown=e=>{if((e.ctrlKey||e.metaKey)&&e.key==="Enter"){e.preventDefault();runSQL()}};$("#runSqlBtn").onclick=runSQL;$("#clearSqlBtn").onclick=()=>{selectedQueryId=null;$("#sqlEditor").value="";parameters();updateEditor();renderSavedQueries();save("meta");$("#sqlEditor").focus()};$("#copyResultsBtn").onclick=async()=>{if(results){await navigator.clipboard.writeText(toTSV(results.columns,results.values));toast("已複製查詢結果。","ok")}};$("#projectName").oninput=()=>save("meta");$("#downloadBtn").onclick=()=>$("#downloadDialog").showModal();$("#downloadJson").onclick=()=>{$("#downloadDialog").close();download()};$("#downloadReport").onclick=()=>{$("#downloadDialog").close();downloadQueryable()};$("#previewReport").onclick=()=>{$("#downloadDialog").close();openTeacherPreview()};$("#importBtn").onclick=()=>$("#fileInput").click();$("#fileInput").onchange=e=>e.target.files[0]&&upload(e.target.files[0]);$("#newBtn").onclick=fresh;$("#authBtn").onclick=async()=>{if(!cloudApi)return toast("尚未設定 Firebase。","error");try{cloudUser?await cloudApi.signOut():await cloudApi.signIn()}catch(e){toast(e.message,"error")}};$("#cloudSaveBtn").onclick=()=>saveCloud(false);$("#cloudProjectsBtn").onclick=openCloudProjects;$("#closeProjectsBtn").onclick=()=>$("#projectsDialog").close();$("#closeFkWarningBtn").onclick=()=>$("#fkWarningDialog").close();$("#closeMaskWarningBtn").onclick=()=>$("#maskWarningDialog").close();$("#helpBtn").onclick=()=>$("#helpDialog").showModal();$("#closeHelpBtn").onclick=()=>$("#helpDialog").close();$$(".help-nav a").forEach(link=>link.onclick=e=>{e.preventDefault();$(link.getAttribute("href"))?.scrollIntoView({block:"start"})});setupStudioTools();init();
   })();
   </script>
 </body>
